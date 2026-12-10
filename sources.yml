@@ -1,0 +1,54 @@
+# ───────── Настройки ─────────
+settings:
+  hours: 30            # брать статьи не старше N часов
+  max_total: 18        # максимум статей в основной ленте
+  per_source: 3        # максимум статей с одного источника
+  explore_count: 3     # сколько статей в блоке «Кругозор»
+  explore_days: 10     # искать «кругозор» среди статей за N дней
+  russian: true        # переводить заголовки и делать выжимки (нужен ключ Claude)
+  model: claude-haiku-5-5
+
+# ───────── Темы (порядок = порядок на странице) ─────────
+topics:
+  ai: Искусственный интеллект
+  robotics: Роботы и автоматизация
+  drones: Дроны
+  aviation: Авиация и двигатели
+  tech: IT и хай-тек
+
+# ───────── Основные источники ─────────
+# keywords: если указаны, берутся только статьи, где встречается хотя бы одно слово.
+# max: свой лимит статей для источника.
+feeds:
+  - {name: Import AI,          url: "https://importai.substack.com/feed",                topic: ai}
+  - {name: Simon Willison,     url: "https://simonwillison.net/atom/everything/",       topic: ai, max: 2}
+  - {name: MIT Technology Review, url: "https://www.technologyreview.com/feed/",        topic: ai,
+     keywords: [AI, "artificial intelligence", robot, drone, chip, quantum]}
+  - {name: TechCrunch AI,      url: "https://techcrunch.com/category/artificial-intelligence/feed/", topic: ai}
+  - {name: arXiv Robotics,     url: "http://export.arxiv.org/rss/cs.RO",                topic: robotics, max: 2}
+  - {name: The Robot Report,   url: "https://www.therobotreport.com/feed/",             topic: robotics}
+  - {name: IEEE Spectrum,      url: "https://spectrum.ieee.org/feeds/feed.rss",         topic: robotics,
+     keywords: [robot, drone, AI, aerospace, aircraft, battery, motor, autonomous, chip]}
+  - {name: DroneDJ,            url: "https://dronedj.com/feed/",                        topic: drones}
+  - {name: DroneLife,          url: "https://dronelife.com/feed/",                      topic: drones}
+  - {name: The War Zone,       url: "https://www.twz.com/feed",                         topic: drones,
+     keywords: [drone, UAV, UAS, unmanned, loitering, autonomous, engine, turbine, hypersonic]}
+  - {name: Simple Flying,      url: "https://simpleflying.com/feed/",                   topic: aviation,
+     keywords: [engine, turbine, electric, hydrogen, eVTOL, supersonic, Boeing, Airbus, GE, Rolls-Royce]}
+  - {name: Ars Technica,       url: "https://feeds.arstechnica.com/arstechnica/index", topic: tech,
+     keywords: [AI, robot, drone, chip, aircraft, battery, space, quantum, GPU]}
+  - {name: Hacker News,        url: "https://hnrss.org/frontpage?points=200",           topic: tech,
+     keywords: [AI, LLM, robot, drone, aircraft, engine, GPU, chip, model, open source]}
+  - {name: The Verge,          url: "https://www.theverge.com/rss/index.xml",          topic: tech,
+     keywords: [AI, robot, drone, chip, OpenAI, Anthropic, Google, Nvidia]}
+
+# ───────── Источники для «Кругозора» (смежные темы) ─────────
+explore:
+  - {name: Quanta Magazine,    url: "https://www.quantamagazine.org/feed/"}
+  - {name: Hackaday,           url: "https://hackaday.com/blog/feed/"}
+  - {name: New Atlas,          url: "https://newatlas.com/index.rss"}
+  - {name: Interesting Engineering, url: "https://interestingengineering.com/feed"}
+  - {name: Ars Technica Science, url: "https://feeds.arstechnica.com/arstechnica/science"}
+  - {name: Electrek,           url: "https://electrek.co/feed/"}
+  - {name: NASA,               url: "https://www.nasa.gov/news-release/feed/"}
+  - {name: Nature News,        url: "https://www.nature.com/nature.rss"}

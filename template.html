@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Утренний выпуск, {{ date }}</title>
+<link rel="manifest" href="{{ root }}manifest.json">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#f3f5f7">
+<style>
+:root{
+  --bg:#f3f5f7; --card:#ffffff; --ink:#161b22; --muted:#667085; --line:#dde2e8; --accent:#0b6b83;
+  --ai:#6d4fd6; --robotics:#c2570c; --drones:#0b6b83; --aviation:#2f6fcb; --tech:#4b5563; --explore:#b4234f;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0f1317; --card:#171c22; --ink:#e8ebef; --muted:#8b95a3; --line:#2a313a; --accent:#5cc3dc;
+  --ai:#a692f2; --robotics:#f0955a; --drones:#5cc3dc; --aviation:#7fa9ee; --tech:#9aa4b2; --explore:#f08aa8}
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font:17px/1.55 Charter,"Iowan Old Style","Palatino Linotype",Georgia,serif;
+  padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+main{max-width:680px;margin:0 auto;padding:28px 18px 56px}
+header{margin-bottom:8px}
+h1{font:700 30px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;margin:0;letter-spacing:-.01em}
+.sub{font:14px system-ui,sans-serif;color:var(--muted);margin-top:4px}
+h2{font:600 15px/1.3 system-ui,sans-serif;margin:38px 0 12px;color:var(--c,var(--ink));
+  display:flex;align-items:center;gap:10px}
+h2::after{content:"";flex:1;height:1px;background:var(--line)}
+article{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--c,var(--accent));
+  border-radius:6px;padding:16px 18px 12px;margin:0 0 12px}
+article h3{font-size:19px;line-height:1.3;margin:0 0 6px;font-weight:700}
+article p{margin:0 0 10px;color:var(--ink)}
+.meta{display:flex;justify-content:space-between;gap:12px;font:13px system-ui,sans-serif;color:var(--muted)}
+.meta a{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line)}
+.meta a:hover,.meta a:focus-visible{color:var(--accent);border-color:var(--accent);outline:none}
+.explore{margin-top:44px}
+.explore h2{--c:var(--explore)}
+.explore .note{font:14px system-ui,sans-serif;color:var(--muted);margin:-4px 0 12px}
+footer{margin-top:44px;font:13px system-ui,sans-serif;color:var(--muted)}
+footer a{color:var(--muted);margin-right:12px;display:inline-block;padding:2px 0}
+.empty{padding:40px 0;color:var(--muted);font-family:system-ui,sans-serif}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>{{ date }}</h1>
+  <div class="sub">Статей в выпуске: {{ total }}</div>
+</header>
+
+{% for s in sections %}
+<section style="--c:var(--{{ s.key }})">
+  <h2>{{ s.label }}</h2>
+  {% for a in s.rows %}
+  <article>
+    <h3>{{ a.title }}</h3>
+    <p>{{ a.summary }}</p>
+    <div class="meta"><span>{{ a.source }}, {{ a.time }}</span><a href="{{ a.url }}" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  {% endfor %}
+</section>
+{% endfor %}
+
+{% if not sections and not explore %}
+<p class="empty">Новых статей не нашлось. Проверьте источники в sources.yml и журнал запуска на GitHub.</p>
+{% endif %}
+
+{% if explore %}
+<section class="explore">
+  <h2>Расширяем кругозор</h2>
+  <div class="note">Смежные темы: наука, энергетика, материалы, инженерия</div>
+  {% for a in explore %}
+  <article style="--c:var(--explore)">
+    <h3>{{ a.title }}</h3>
+    <p>{{ a.summary }}</p>
+    <div class="meta"><span>{{ a.source }}</span><a href="{{ a.url }}" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  {% endfor %}
+</section>
+{% endif %}
+
+<footer>
+  <div>Прошлые выпуски</div>
+  {% for d in archive %}<a href="{{ root }}archive/{{ d }}.html">{{ d[8:] }}.{{ d[5:7] }}</a>{% endfor %}
+</footer>
+</main>
+</body>
+</html>
