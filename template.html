@@ -6,41 +6,61 @@
 <title>Утренний выпуск, {{ date }}</title>
 <link rel="manifest" href="{{ root }}manifest.json">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="theme-color" content="#f3f5f7">
+<meta name="theme-color" content="#e8d9b8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#f3f5f7; --card:#ffffff; --ink:#161b22; --muted:#667085; --line:#dde2e8; --accent:#0b6b83;
-  --ai:#6d4fd6; --robotics:#c2570c; --drones:#0b6b83; --aviation:#2f6fcb; --tech:#4b5563; --explore:#b4234f;
+  --paper:#e8d9b8; --edge:#c9b384; --ink:#3b2a1a; --faded:#7a6445; --rule:#a89068; --link:#6b3a14;
+  --grain:.5;
 }
 @media (prefers-color-scheme:dark){
-  :root{--bg:#0f1317; --card:#171c22; --ink:#e8ebef; --muted:#8b95a3; --line:#2a313a; --accent:#5cc3dc;
-  --ai:#a692f2; --robotics:#f0955a; --drones:#5cc3dc; --aviation:#7fa9ee; --tech:#9aa4b2; --explore:#f08aa8}
+  :root{--paper:#2b2218; --edge:#17110b; --ink:#e2d1ad; --faded:#a08c68; --rule:#5a4932; --link:#e0b676; --grain:.22}
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);
-  font:17px/1.55 Charter,"Iowan Old Style","Palatino Linotype",Georgia,serif;
-  padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
-main{max-width:680px;margin:0 auto;padding:28px 18px 56px}
-header{margin-bottom:8px}
-h1{font:700 30px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;margin:0;letter-spacing:-.01em}
-.sub{font:14px system-ui,sans-serif;color:var(--muted);margin-top:4px}
-h2{font:600 15px/1.3 system-ui,sans-serif;margin:38px 0 12px;color:var(--c,var(--ink));
-  display:flex;align-items:center;gap:10px}
-h2::after{content:"";flex:1;height:1px;background:var(--line)}
-article{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--c,var(--accent));
-  border-radius:6px;padding:16px 18px 12px;margin:0 0 12px}
-article h3{font-size:19px;line-height:1.3;margin:0 0 6px;font-weight:700}
-article p{margin:0 0 10px;color:var(--ink)}
-.meta{display:flex;justify-content:space-between;gap:12px;font:13px system-ui,sans-serif;color:var(--muted)}
-.meta a{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line)}
-.meta a:hover,.meta a:focus-visible{color:var(--accent);border-color:var(--accent);outline:none}
-.explore{margin-top:44px}
-.explore h2{--c:var(--explore)}
-.explore .note{font:14px system-ui,sans-serif;color:var(--muted);margin:-4px 0 12px}
-footer{margin-top:44px;font:13px system-ui,sans-serif;color:var(--muted)}
-footer a{color:var(--muted);margin-right:12px;display:inline-block;padding:2px 0}
-.empty{padding:40px 0;color:var(--muted);font-family:system-ui,sans-serif}
+body{
+  margin:0; color:var(--ink);
+  background:radial-gradient(ellipse at 50% 35%, var(--paper) 55%, var(--edge) 135%) fixed var(--paper);
+  font:20px/1.55 "EB Garamond",Garamond,"Iowan Old Style",Georgia,serif;
+  padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom);
+  min-height:100vh;
+}
+/* зернистость бумаги */
+body::before{
+  content:""; position:fixed; inset:0; z-index:0; pointer-events:none; opacity:var(--grain);
+  mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .25 0 0 0 0 .12 0 0 0 .6 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+main{position:relative; z-index:1; max-width:640px; margin:0 auto; padding:34px 22px 64px}
+
+header{text-align:center; padding-bottom:18px; margin-bottom:6px;
+  border-bottom:3px double var(--rule)}
+h1{font:700 34px/1.15 "Old Standard TT",Georgia,serif; margin:0; letter-spacing:.01em}
+.sub{font-style:italic; color:var(--faded); margin-top:6px; font-size:17px}
+
+h2{font:italic 400 24px/1.2 "Old Standard TT",Georgia,serif; text-align:center;
+  margin:44px 0 20px; color:var(--ink)}
+h2::before{content:"❦"; display:block; font-style:normal; font-size:20px; color:var(--faded); margin-bottom:8px}
+
+article{padding:18px 0 16px; border-top:1px solid var(--rule)}
+section > h2 + article{border-top:0; padding-top:0}
+article h3{font:700 21px/1.3 "Old Standard TT",Georgia,serif; margin:0 0 7px}
+article p{margin:0 0 8px; text-align:justify; hyphens:auto; -webkit-hyphens:auto}
+.meta{display:flex; justify-content:space-between; gap:12px; font-size:16px; font-style:italic; color:var(--faded)}
+.meta a{color:var(--link); text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:3px}
+.meta a:hover,.meta a:focus-visible{text-decoration-thickness:2px; outline:none}
+
+.explore{margin-top:52px; padding-top:6px; border-top:3px double var(--rule)}
+.explore .note{font-style:italic; color:var(--faded); text-align:center; margin:-8px 0 20px; font-size:17px}
+
+footer{margin-top:50px; padding-top:14px; border-top:3px double var(--rule); text-align:center;
+  font-size:16px; color:var(--faded); font-style:italic}
+footer a{color:var(--link); margin:0 7px; display:inline-block; padding:2px 0; text-decoration:none; font-style:normal}
+footer a:hover{text-decoration:underline}
+.empty{padding:40px 0; text-align:center; font-style:italic; color:var(--faded)}
+::selection{background:var(--rule); color:var(--paper)}
 </style>
 </head>
 <body>
@@ -51,7 +71,7 @@ footer a{color:var(--muted);margin-right:12px;display:inline-block;padding:2px 0
 </header>
 
 {% for s in sections %}
-<section style="--c:var(--{{ s.key }})">
+<section>
   <h2>{{ s.label }}</h2>
   {% for a in s.rows %}
   <article>
@@ -72,7 +92,7 @@ footer a{color:var(--muted);margin-right:12px;display:inline-block;padding:2px 0
   <h2>Расширяем кругозор</h2>
   <div class="note">Смежные темы: наука, энергетика, материалы, инженерия</div>
   {% for a in explore %}
-  <article style="--c:var(--explore)">
+  <article>
     <h3>{{ a.title }}</h3>
     <p>{{ a.summary }}</p>
     <div class="meta"><span>{{ a.source }}</span><a href="{{ a.url }}" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
