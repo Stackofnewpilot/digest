@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Утренний выпуск, Воскресенье, 13 декабря</title>
+<link rel="manifest" href="../manifest.json">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#e8d9b8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#e8d9b8; --edge:#c9b384; --ink:#3b2a1a; --faded:#7a6445; --rule:#a89068; --link:#6b3a14;
+  --grain:.5;
+}
+@media (prefers-color-scheme:dark){
+  :root{--paper:#2b2218; --edge:#17110b; --ink:#e2d1ad; --faded:#a08c68; --rule:#5a4932; --link:#e0b676; --grain:.22}
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; color:var(--ink);
+  background:radial-gradient(ellipse at 50% 35%, var(--paper) 55%, var(--edge) 135%) fixed var(--paper);
+  font:20px/1.55 "EB Garamond",Garamond,"Iowan Old Style",Georgia,serif;
+  padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom);
+  min-height:100vh;
+}
+/* зернистость бумаги */
+body::before{
+  content:""; position:fixed; inset:0; z-index:0; pointer-events:none; opacity:var(--grain);
+  mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .25 0 0 0 0 .12 0 0 0 .6 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+main{position:relative; z-index:1; max-width:640px; margin:0 auto; padding:34px 22px 64px}
+
+header{text-align:center; padding-bottom:18px; margin-bottom:6px;
+  border-bottom:3px double var(--rule)}
+h1{font:700 34px/1.15 "Old Standard TT",Georgia,serif; margin:0; letter-spacing:.01em}
+.sub{font-style:italic; color:var(--faded); margin-top:6px; font-size:17px}
+
+h2{font:italic 400 24px/1.2 "Old Standard TT",Georgia,serif; text-align:center;
+  margin:44px 0 20px; color:var(--ink)}
+h2::before{content:"❦"; display:block; font-style:normal; font-size:20px; color:var(--faded); margin-bottom:8px}
+
+article{padding:18px 0 16px; border-top:1px solid var(--rule)}
+section > h2 + article{border-top:0; padding-top:0}
+article h3{font:700 21px/1.3 "Old Standard TT",Georgia,serif; margin:0 0 7px}
+article p{margin:0 0 8px; text-align:justify; hyphens:auto; -webkit-hyphens:auto}
+.meta{display:flex; justify-content:space-between; gap:12px; font-size:16px; font-style:italic; color:var(--faded)}
+.meta a{color:var(--link); text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:3px}
+.meta a:hover,.meta a:focus-visible{text-decoration-thickness:2px; outline:none}
+
+.explore{margin-top:52px; padding-top:6px; border-top:3px double var(--rule)}
+.explore .note{font-style:italic; color:var(--faded); text-align:center; margin:-8px 0 20px; font-size:17px}
+
+footer{margin-top:50px; padding-top:14px; border-top:3px double var(--rule); text-align:center;
+  font-size:16px; color:var(--faded); font-style:italic}
+footer a{color:var(--link); margin:0 7px; display:inline-block; padding:2px 0; text-decoration:none; font-style:normal}
+footer a:hover{text-decoration:underline}
+.empty{padding:40px 0; text-align:center; font-style:italic; color:var(--faded)}
+::selection{background:var(--rule); color:var(--paper)}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>Воскресенье, 13 декабря</h1>
+  <div class="sub">Статей в выпуске: 18</div>
+</header>
+
+
+<section>
+  <h2>Искусственный интеллект</h2>
+  
+  <article>
+    <h3>Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)</h3>
+    <p>Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to &#34;Sign in with Bluesky&#34;, or any other AT Protocol identity, to your Datasette instance. Unlike…</p>
+    <div class="meta"><span>Simon Willison, 18:54</span><a href="https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>datasette-auth-atproto 0.1</h3>
+    <p>Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today&#39;s advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of…</p>
+    <div class="meta"><span>Simon Willison, 18:35</span><a href="https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Google may have paused its work with data labeling startup Mercor</h3>
+    <p>The news is ostensibly unrelated to accusations about Mercor&#39;s business in China.</p>
+    <div class="meta"><span>TechCrunch AI, 15:50</span><a href="https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers</h3>
+    <p>Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.</p>
+    <div class="meta"><span>TechCrunch AI, 13:00</span><a href="https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>OpenAI reportedly sees major revenue slowdown</h3>
+    <p>OpenAI reportedly missed most of its revenue targets in November.</p>
+    <div class="meta"><span>TechCrunch AI, 12:27</span><a href="https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+</section>
+
+<section>
+  <h2>Авиация и двигатели</h2>
+  
+  <article>
+    <h3>How Much A General Electric GEnx Engine Costs For The Boeing 787 Dreamliner &amp; 747-8</h3>
+    <p>The GEnx engine is a key cost driver for both the 787 and 747-8, although getting into the weeds helps understand these costs better.</p>
+    <div class="meta"><span>Simple Flying, 06:00</span><a href="https://simpleflying.com/how-much-general-electric-genx-engine-costs-boeing-787-dreamliner-747-8/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Why The Boeing 747&#39;s Upper Deck Hump Will Be Nearly Impossible To Replicate In A Modern Jet</h3>
+    <p>The 747’s hump became iconic because it solved old problems that modern jets no longer have.</p>
+    <div class="meta"><span>Simple Flying, 05:15</span><a href="https://simpleflying.com/why-boeing-747-upper-deck-hump-is-nearly-impossible-replicate-modern-jet/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Qatar Airways Plans To Cut Its Cabin Configurations From About 25 To 9 By The Mid-2030s</h3>
+    <p>From a wide range of cabin layouts down to a select few, this is Qatar Airways&#39; new era of consistency.</p>
+    <div class="meta"><span>Simple Flying, 00:00</span><a href="https://simpleflying.com/qatar-airways-cut-cabin-configurations-25-to-9/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+</section>
+
+<section>
+  <h2>IT и хай-тек</h2>
+  
+  <article>
+    <h3>Researchers derailed AI cyberattacks with video games</h3>
+    <p>Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in…</p>
+    <div class="meta"><span>The Verge, 14:13</span><a href="https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>The abc conjecture [pdf]</h3>
+    <p>Article URL: https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50867875 Points: 572 # Comments: 530</p>
+    <div class="meta"><span>Hacker News, 13:11</span><a href="https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>OpenAI’s new water and power numbers are missing the big picture</h3>
+    <p>OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or…</p>
+    <div class="meta"><span>The Verge, 12:24</span><a href="https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Ledger tells Taproot users to move funds</h3>
+    <p>Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger Bitcoin app older than 2.6.0, treat the…</p>
+    <div class="meta"><span>The Verge, 12:20</span><a href="https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Critical security update in Home Assistant 2026.12.2</h3>
+    <p>https://lwn.net/Articles/1113166/ https://blog.trailofbits.com/2026/12/10/unpatched-critical-v... Comments URL: https://news.ycombinator.com/item?id=50867211 Points: 244 # Comments: 163</p>
+    <div class="meta"><span>Hacker News, 12:04</span><a href="https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Ask HN: What are your favorite niche books?</h3>
+    <p>In any domain, it could be learning a subject (e.g. A short history of chemistry by Asimov) or just general fiction (Ernst and Falk by Lessing) A few that I like other than the ones above are Pan by Knut Hamsun - fiction/philosohy Emilia Galotti - Play/fiction Main criteria is overlooked and…</p>
+    <div class="meta"><span>Hacker News, 09:19</span><a href="https://news.ycombinator.com/item?id=50865757" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>For sale: Custom space program, ready to launch</h3>
+    <p>Countries no longer need a national space program. What does that mean for geopolitics?</p>
+    <div class="meta"><span>Ars Technica, 07:11</span><a href="https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+</section>
+
+
+
+
+
+<section class="explore">
+  <h2>Расширяем кругозор</h2>
+  <div class="note">Смежные темы: наука, энергетика, материалы, инженерия</div>
+  
+  <article>
+    <h3>Airplane Parts and Function</h3>
+    <p>BEGINNER’S GUIDE TO AERONAUTICS Airplane Parts and Function This page shows the parts of an airplane and their functions. Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the…</p>
+    <div class="meta"><span>NASA</span><a href="https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>High-temperature superconductivity in Nd 0.85 Sr 0.15 NiO 2 membranes under pressure</h3>
+    <p>Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11385-8 High-pressure measurements of freestanding infinite-layer nickelate membranes show a linear increase in superconducting transition temperature.</p>
+    <div class="meta"><span>Nature News</span><a href="https://www.nature.com/articles/s41586-026-11385-8" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>EVE claims insane 100C battery cell that charges in 36 seconds</h3>
+    <p>EVE Energy, the Chinese company making the large cylindrical cells in BMW’s new iX3, has unveiled a racing battery cell it says can charge and discharge at more than 100C. At that rate, a full charge of the cell takes 36 seconds or less. EVE is calling it “a battery that shouldn’t exist.” But the…</p>
+    <div class="meta"><span>Electrek</span><a href="https://electrek.co/2026/12/09/eve-energy-100c-battery-cell-36-second-charge/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+</section>
+
+
+<footer>
+  <div>Прошлые выпуски</div>
+  <a href="../archive/2026-12-13.html">13.12</a><a href="../archive/2026-12-12.html">12.12</a><a href="../archive/2026-12-11.html">11.12</a><a href="../archive/2026-12-10.html">10.12</a>
+</footer>
+</main>
+</body>
+</html>
