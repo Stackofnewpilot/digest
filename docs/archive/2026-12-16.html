@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Утренний выпуск, Среда, 16 декабря</title>
+<link rel="manifest" href="../manifest.json">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#e8d9b8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#e8d9b8; --edge:#c9b384; --ink:#3b2a1a; --faded:#7a6445; --rule:#a89068; --link:#6b3a14;
+  --grain:.5;
+}
+@media (prefers-color-scheme:dark){
+  :root{--paper:#2b2218; --edge:#17110b; --ink:#e2d1ad; --faded:#a08c68; --rule:#5a4932; --link:#e0b676; --grain:.22}
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; color:var(--ink);
+  background:radial-gradient(ellipse at 50% 35%, var(--paper) 55%, var(--edge) 135%) fixed var(--paper);
+  font:20px/1.55 "EB Garamond",Garamond,"Iowan Old Style",Georgia,serif;
+  padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom);
+  min-height:100vh;
+}
+/* зернистость бумаги */
+body::before{
+  content:""; position:fixed; inset:0; z-index:0; pointer-events:none; opacity:var(--grain);
+  mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .25 0 0 0 0 .12 0 0 0 .6 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+main{position:relative; z-index:1; max-width:640px; margin:0 auto; padding:34px 22px 64px}
+
+header{text-align:center; padding-bottom:18px; margin-bottom:6px;
+  border-bottom:3px double var(--rule)}
+h1{font:700 34px/1.15 "Old Standard TT",Georgia,serif; margin:0; letter-spacing:.01em}
+.sub{font-style:italic; color:var(--faded); margin-top:6px; font-size:17px}
+
+h2{font:italic 400 24px/1.2 "Old Standard TT",Georgia,serif; text-align:center;
+  margin:44px 0 20px; color:var(--ink)}
+h2::before{content:"❦"; display:block; font-style:normal; font-size:20px; color:var(--faded); margin-bottom:8px}
+
+article{padding:18px 0 16px; border-top:1px solid var(--rule)}
+section > h2 + article{border-top:0; padding-top:0}
+article h3{font:700 21px/1.3 "Old Standard TT",Georgia,serif; margin:0 0 7px}
+article p{margin:0 0 8px; text-align:justify; hyphens:auto; -webkit-hyphens:auto}
+.meta{display:flex; justify-content:space-between; gap:12px; font-size:16px; font-style:italic; color:var(--faded)}
+.meta a{color:var(--link); text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:3px}
+.meta a:hover,.meta a:focus-visible{text-decoration-thickness:2px; outline:none}
+
+.explore{margin-top:52px; padding-top:6px; border-top:3px double var(--rule)}
+.explore .note{font-style:italic; color:var(--faded); text-align:center; margin:-8px 0 20px; font-size:17px}
+
+footer{margin-top:50px; padding-top:14px; border-top:3px double var(--rule); text-align:center;
+  font-size:16px; color:var(--faded); font-style:italic}
+footer a{color:var(--link); margin:0 7px; display:inline-block; padding:2px 0; text-decoration:none; font-style:normal}
+footer a:hover{text-decoration:underline}
+.empty{padding:40px 0; text-align:center; font-style:italic; color:var(--faded)}
+::selection{background:var(--rule); color:var(--paper)}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>Среда, 16 декабря</h1>
+  <div class="sub">Статей в выпуске: 21</div>
+</header>
+
+
+<section>
+  <h2>Искусственный интеллект</h2>
+  
+  <article>
+    <h3>Introducing AI @ Work</h3>
+    <p>For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed, who is building it, how it works, and what effects it is…</p>
+    <div class="meta"><span>MIT Technology Review, 05:00</span><a href="https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>datasette 1.0a49</h3>
+    <p>Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key. The release also features a new API…</p>
+    <div class="meta"><span>Simon Willison, 00:30</span><a href="https://simonwillison.net/2026/Dec/16/datasette/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Meta brings Muse to India after forcing Instinct off WhatsApp</h3>
+    <p>Muse app will be available only on iOS in India at launch</p>
+    <div class="meta"><span>TechCrunch AI, 22:42</span><a href="https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)</h3>
+    <p>Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January . I&#39;ve been looking for ways to add sandboxed code execution to…</p>
+    <div class="meta"><span>Simon Willison, 18:54</span><a href="https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Allstate finally admits massive tech outage was caused by AI-driven cyberattacks</h3>
+    <p>The insurance giant says it&#39;s still investigating the scope and impact of the incident but insists that it doesn&#39;t expect a material financial impact.</p>
+    <div class="meta"><span>TechCrunch AI, 18:48</span><a href="https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation</h3>
+    <p>Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.</p>
+    <div class="meta"><span>TechCrunch AI, 18:35</span><a href="https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+</section>
+
+<section>
+  <h2>Дроны</h2>
+  
+  <article>
+    <h3>Russia’s New Geran-5K “Pelargonia” Heavy-Warhead Jet Drone Reportedly Used Against Kherson Bridge</h3>
+    <p>If reports of a 441-pound warhead are accurate, the new variant more than doubles the baseline Geran-5’s payload. The post Russia’s New Geran-5K “Pelargonia” Heavy-Warhead Jet Drone Reportedly Used Against Kherson Bridge appeared first on TWZ .</p>
+    <div class="meta"><span>The War Zone, 13:56</span><a href="https://www.twz.com/air/russias-new-geran-5k-pelargonia-heavy-warhead-jet-drone-reportedly-used-against-kherson-bridge" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+</section>
+
+<section>
+  <h2>Авиация и двигатели</h2>
+  
+  <article>
+    <h3>7 Airports With The World&#39;s Longest Commercial Runways In Operation</h3>
+    <p>Seven runways, and seven very different reasons they had to be built this long.</p>
+    <div class="meta"><span>Simple Flying, 05:15</span><a href="https://simpleflying.com/worlds-seven-longest-commercial-runways/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Boeing Sold Fewer Than 600 737-900s Despite Seats For Up To 220 Passengers</h3>
+    <p>Why did the 737-900 not see the same delivery figures as other variants?</p>
+    <div class="meta"><span>Simple Flying, 01:00</span><a href="https://simpleflying.com/boeing-sold-fewer-600-737-900s-despite-seats-up-to-220-passengers/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>At Least 5 Passenger Jets Declare Emergencies In Severe Turbulence Near Washington Dulles</h3>
+    <p>Severe weather caused widespread disruption, with flights diverted across the East Coast.</p>
+    <div class="meta"><span>Simple Flying, 23:49</span><a href="https://simpleflying.com/passenger-jets-declare-emergencies-severe-turbulence-washington-dulles/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+</section>
+
+<section>
+  <h2>IT и хай-тек</h2>
+  
+  <article>
+    <h3>AI shopping is glitchy, messy, and maybe great for business</h3>
+    <p>The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store&#39;s offerings, and selected and grabbed their own…</p>
+    <div class="meta"><span>The Verge, 07:00</span><a href="https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>AI attack tools are making margin calls on tech debt</h3>
+    <p>Article URL: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/ Comments URL: https://news.ycombinator.com/item?id=50914441 Points: 262 # Comments: 182</p>
+    <div class="meta"><span>Hacker News, 22:26</span><a href="https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Sky blue is the future of LG’s RGB LED TVs</h3>
+    <p>LG will show the next evolution of its RGB LED TVs at CES 2027, and it&#39;s sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that&#39;s a mouthful) will include a cyan light source as part of its backlight, expanding on the red, green, and blue LEDs used on last year&#39;s model. Paired […]</p>
+    <div class="meta"><span>The Verge, 20:00</span><a href="https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>We call upon Congress to protect open source and open-weight A.I.</h3>
+    <p>https://web.archive.org/web/20261216004833/https://openintel... Comments URL: https://news.ycombinator.com/item?id=50913048 Points: 874 # Comments: 298</p>
+    <div class="meta"><span>Hacker News, 19:36</span><a href="https://openintelligence.foundation/protect-open-models/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>FDA approves unproven blood test for multiple cancers; experts wary</h3>
+    <p>The $800 test raises concerns about scary false positives and dangerous false negatives.</p>
+    <div class="meta"><span>Ars Technica, 18:33</span><a href="https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Gemini Decision 2</h3>
+    <p>https://artificialanalysis.ai/evaluations/artificial-analysi... Comments URL: https://news.ycombinator.com/item?id=50911482 Points: 457 # Comments: 138</p>
+    <div class="meta"><span>Hacker News, 17:07</span><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Gemini’s computer use is now free on Mac</h3>
+    <p>Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like &#34;pulling specs from a PDF to fill out web […]</p>
+    <div class="meta"><span>The Verge, 16:45</span><a href="https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers</h3>
+    <p>The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.</p>
+    <div class="meta"><span>Ars Technica, 13:49</span><a href="https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+</section>
+
+
+
+
+
+<section class="explore">
+  <h2>Расширяем кругозор</h2>
+  <div class="note">Смежные темы: наука, энергетика, материалы, инженерия</div>
+  
+  <article>
+    <h3>World&#39;s oldest wild bird and prolific mother is back on the nest at age 75</h3>
+    <p>The world&#39;s oldest known wild bird has been spotted back at the nesting site – where she was also born – at Hawaii&#39;s Midway Atoll National Wildlife Refuge. And, even though she&#39;s in her mid-70s, almost twice the age of her expected lifespan, it looks like she&#39;s getting ready to be a mother once…</p>
+    <div class="meta"><span>New Atlas</span><a href="https://newatlas.com/biology/world-oldest-wild-bird-wisdom/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>BMW’s new i3 is getting a wagon sibling — Here’s an early look</h3>
+    <p>The new BMW i3 sedan already offers more range than nearly any other EV, ultra-fast charging, and BMW’s Neue Klasse tech. Soon, it will get a wagon sibling. more…</p>
+    <div class="meta"><span>Electrek</span><a href="https://electrek.co/2026/12/10/bmws-new-i3-getting-wagon-sibling-early-look/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>New proof settles decades-old question about randomness in dynamic hash tables</h3>
+    <p>Researchers have solved a long-standing problem in theoretical computer science, proving that dynamic hash tables...</p>
+    <div class="meta"><span>Interesting Engineering</span><a href="https://interestingengineering.com/ai-robotics/deterministic-hash-tables-randomness-proof" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+</section>
+
+
+<footer>
+  <div>Прошлые выпуски</div>
+  <a href="../archive/2026-12-16.html">16.12</a><a href="../archive/2026-12-15.html">15.12</a><a href="../archive/2026-12-14.html">14.12</a><a href="../archive/2026-12-13.html">13.12</a><a href="../archive/2026-12-12.html">12.12</a><a href="../archive/2026-12-11.html">11.12</a><a href="../archive/2026-12-10.html">10.12</a>
+</footer>
+</main>
+</body>
+</html>
