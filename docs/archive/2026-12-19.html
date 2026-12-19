@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Утренний выпуск, Суббота, 19 декабря</title>
+<link rel="manifest" href="../manifest.json">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#e8d9b8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#e8d9b8; --edge:#c9b384; --ink:#3b2a1a; --faded:#7a6445; --rule:#a89068; --link:#6b3a14;
+  --grain:.5;
+}
+@media (prefers-color-scheme:dark){
+  :root{--paper:#2b2218; --edge:#17110b; --ink:#e2d1ad; --faded:#a08c68; --rule:#5a4932; --link:#e0b676; --grain:.22}
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; color:var(--ink);
+  background:radial-gradient(ellipse at 50% 35%, var(--paper) 55%, var(--edge) 135%) fixed var(--paper);
+  font:20px/1.55 "EB Garamond",Garamond,"Iowan Old Style",Georgia,serif;
+  padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom);
+  min-height:100vh;
+}
+/* зернистость бумаги */
+body::before{
+  content:""; position:fixed; inset:0; z-index:0; pointer-events:none; opacity:var(--grain);
+  mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .25 0 0 0 0 .12 0 0 0 .6 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+main{position:relative; z-index:1; max-width:640px; margin:0 auto; padding:34px 22px 64px}
+
+header{text-align:center; padding-bottom:18px; margin-bottom:6px;
+  border-bottom:3px double var(--rule)}
+h1{font:700 34px/1.15 "Old Standard TT",Georgia,serif; margin:0; letter-spacing:.01em}
+.sub{font-style:italic; color:var(--faded); margin-top:6px; font-size:17px}
+
+h2{font:italic 400 24px/1.2 "Old Standard TT",Georgia,serif; text-align:center;
+  margin:44px 0 20px; color:var(--ink)}
+h2::before{content:"❦"; display:block; font-style:normal; font-size:20px; color:var(--faded); margin-bottom:8px}
+
+article{padding:18px 0 16px; border-top:1px solid var(--rule)}
+section > h2 + article{border-top:0; padding-top:0}
+article h3{font:700 21px/1.3 "Old Standard TT",Georgia,serif; margin:0 0 7px}
+article p{margin:0 0 8px; text-align:justify; hyphens:auto; -webkit-hyphens:auto}
+.meta{display:flex; justify-content:space-between; gap:12px; font-size:16px; font-style:italic; color:var(--faded)}
+.meta a{color:var(--link); text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:3px}
+.meta a:hover,.meta a:focus-visible{text-decoration-thickness:2px; outline:none}
+
+.explore{margin-top:52px; padding-top:6px; border-top:3px double var(--rule)}
+.explore .note{font-style:italic; color:var(--faded); text-align:center; margin:-8px 0 20px; font-size:17px}
+
+footer{margin-top:50px; padding-top:14px; border-top:3px double var(--rule); text-align:center;
+  font-size:16px; color:var(--faded); font-style:italic}
+footer a{color:var(--link); margin:0 7px; display:inline-block; padding:2px 0; text-decoration:none; font-style:normal}
+footer a:hover{text-decoration:underline}
+.empty{padding:40px 0; text-align:center; font-style:italic; color:var(--faded)}
+::selection{background:var(--rule); color:var(--paper)}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>Суббота, 19 декабря</h1>
+  <div class="sub">Статей в выпуске: 21</div>
+</header>
+
+
+<section>
+  <h2>Искусственный интеллект</h2>
+  
+  <article>
+    <h3>a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse</h3>
+    <p>Andreessen Horowitz&#39;s star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn&#39;t scare him.</p>
+    <div class="meta"><span>TechCrunch AI, 18:43</span><a href="https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension</h3>
+    <p>The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.</p>
+    <div class="meta"><span>TechCrunch AI, 17:19</span><a href="https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Search open data portals and import data into Datasette (Datasette Advent Day 18)</h3>
+    <p>Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata government open…</p>
+    <div class="meta"><span>Simon Willison, 16:31</span><a href="https://simonwillison.net/2026/Dec/18/search-open-data-portals/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Anthropic wants to pace AI development. Wall Street is betting on acceleration.</h3>
+    <p>Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.</p>
+    <div class="meta"><span>TechCrunch AI, 15:48</span><a href="https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>datasette-import-from-url 0.1a1</h3>
+    <p>Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today&#39;s advent video . Tags: datasette</p>
+    <div class="meta"><span>Simon Willison, 14:58</span><a href="https://simonwillison.net/2026/Dec/18/datasette-import-from-url/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+</section>
+
+<section>
+  <h2>Роботы и автоматизация</h2>
+  
+  <article>
+    <h3>Boston Dynamics targets 2x speed improvement after Atlas pilot</h3>
+    <p>Boston Dynamics’ Atlas reached 98% parts-sequencing completion at Hyundai’s Georgia plant, though it ran twice too slowly and needed human help. The post Boston Dynamics targets 2x speed improvement after Atlas pilot appeared first on The Robot Report .</p>
+    <div class="meta"><span>The Robot Report, 15:44</span><a href="https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+</section>
+
+<section>
+  <h2>Дроны</h2>
+  
+  <article>
+    <h3>Swarm-Zapping High-Power Microwave Weapon To Make First U.S. Base Deployment</h3>
+    <p>Epirus&#39; Leonidas high-power microwave counter-drone system is finally making its operational stateside debut. The post Swarm-Zapping High-Power Microwave Weapon To Make First U.S. Base Deployment appeared first on TWZ .</p>
+    <div class="meta"><span>The War Zone, 16:39</span><a href="https://www.twz.com/news-features/swarm-zapping-high-power-microwave-weapon-to-make-first-u-s-base-deployment" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+</section>
+
+<section>
+  <h2>Авиация и двигатели</h2>
+  
+  <article>
+    <h3>The Top 5 Items Flight Attendants Say Passengers Should Take Out Of Their Checked Bags &amp; Why</h3>
+    <p>Good advice when plans change last minute.</p>
+    <div class="meta"><span>Simple Flying, 04:00</span><a href="https://simpleflying.com/top-5-items-flight-attendants-say-passengers-take-out-checked-bags-why/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Emirates Now Expects Zero Boeing 777X Deliveries In 2027 After GE&#39;s Engine Fix Fails</h3>
+    <p>The Dubai carrier has been forced to rethink its long-awaited fleet expansion.</p>
+    <div class="meta"><span>Simple Flying, 00:17</span><a href="https://simpleflying.com/emirates-zero-boeing-777x-deliveries-2027-ge-engine-fix-fails/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Miami-Bound Air France 777 Declares Emergency Over Possible Fire, Diverts To Iceland</h3>
+    <p>The 2004-built aircraft was met by emergency services at Keflavik, with no injuries reported among passengers or crew.</p>
+    <div class="meta"><span>Simple Flying, 00:03</span><a href="https://simpleflying.com/air-france-777-miami-declares-emergency-fire-diverts-iceland/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+</section>
+
+<section>
+  <h2>IT и хай-тек</h2>
+  
+  <article>
+    <h3>Wix refunded my com domain transfer, locked my account, and now claims ownership</h3>
+    <p>I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. Wix then requested photos of my ID and bank card through an insecure email channel and…</p>
+    <div class="meta"><span>Hacker News, 03:04</span><a href="https://news.ycombinator.com/item?id=50962809" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Ask HN: How can one help improve open models?</h3>
+    <p>in the wake of anthropic&#39;s restrictions on pretraining research, i am curious, how can one help improve open models? Comments URL: https://news.ycombinator.com/item?id=50960937 Points: 276 # Comments: 89</p>
+    <div class="meta"><span>Hacker News, 22:07</span><a href="https://news.ycombinator.com/item?id=50960937" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Expanding our safeguards on AI research</h3>
+    <p>Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 552 # Comments: 579</p>
+    <div class="meta"><span>Hacker News, 20:45</span><a href="https://www.anthropic.com/news/expanding-safeguards-ai-research" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Linux app support fixes one of the Googlebooks’ biggest problems</h3>
+    <p>Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but…</p>
+    <div class="meta"><span>The Verge, 18:47</span><a href="https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Chemists turn carbon dioxide from the air into recyclable plastic</h3>
+    <p>During recycling, the carbon dioxide gets captured into a mineral.</p>
+    <div class="meta"><span>Ars Technica, 18:23</span><a href="https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>ChatGPT’s Skydive voice control is now on Windows</h3>
+    <p>OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it&#39;s now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature…</p>
+    <div class="meta"><span>The Verge, 18:04</span><a href="https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>FTC and DOJ say that reverse acquihires need to go through antitrust review</h3>
+    <p>Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these &#34;reverse acquihires&#34;…</p>
+    <div class="meta"><span>The Verge, 17:37</span><a href="https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Here&#39;s the roadmap for Starship&#39;s first flight from Florida&#39;s Space Coast</h3>
+    <p>Fueling tests, engine integration, static fires, and another transoceanic shipment await.</p>
+    <div class="meta"><span>Ars Technica, 16:06</span><a href="https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+</section>
+
+
+
+
+
+<section class="explore">
+  <h2>Расширяем кругозор</h2>
+  <div class="note">Смежные темы: наука, энергетика, материалы, инженерия</div>
+  
+  <article>
+    <h3>Six clever features transform this $13 bucket into an innovative multitool</h3>
+    <p>The internet has never been this excited about a bucket before. And thankfully, it&#39;s not all hype. The MultiPail, as it&#39;s called, actually has some neat tricks up its sleeve. Continue Reading Category: Gear , Outdoors Tags: Tools , Inventors , Multi-functional , Shipping Container , Utility vehicles</p>
+    <div class="meta"><span>New Atlas</span><a href="https://newatlas.com/outdoor-gear/multipail-edge-concepts-bucket/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Conformational ensemble prediction for multidomain proteins and complexes</h3>
+    <p>Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11440-4 IDPFold2 accurately predicts conformational ensembles for folded domains, intrinsically disordered regions and multidomain proteins.</p>
+    <div class="meta"><span>Nature News</span><a href="https://www.nature.com/articles/s41586-026-11440-4" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Why Does Nature Rhyme?</h3>
+    <p>Equations from disparate parts of physics can closely resemble one another. The reason for this spans coincidence, universal truth, and human nature. The post Why Does Nature Rhyme? first appeared on Quanta Magazine</p>
+    <div class="meta"><span>Quanta Magazine</span><a href="https://www.quantamagazine.org/why-does-nature-rhyme-20261218/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+</section>
+
+
+<footer>
+  <div>Прошлые выпуски</div>
+  <a href="../archive/2026-12-19.html">19.12</a><a href="../archive/2026-12-18.html">18.12</a><a href="../archive/2026-12-17.html">17.12</a><a href="../archive/2026-12-16.html">16.12</a><a href="../archive/2026-12-15.html">15.12</a><a href="../archive/2026-12-14.html">14.12</a><a href="../archive/2026-12-13.html">13.12</a><a href="../archive/2026-12-12.html">12.12</a><a href="../archive/2026-12-11.html">11.12</a><a href="../archive/2026-12-10.html">10.12</a>
+</footer>
+</main>
+</body>
+</html>
