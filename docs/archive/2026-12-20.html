@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Утренний выпуск, Воскресенье, 20 декабря</title>
+<link rel="manifest" href="../manifest.json">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#e8d9b8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#e8d9b8; --edge:#c9b384; --ink:#3b2a1a; --faded:#7a6445; --rule:#a89068; --link:#6b3a14;
+  --grain:.5;
+}
+@media (prefers-color-scheme:dark){
+  :root{--paper:#2b2218; --edge:#17110b; --ink:#e2d1ad; --faded:#a08c68; --rule:#5a4932; --link:#e0b676; --grain:.22}
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; color:var(--ink);
+  background:radial-gradient(ellipse at 50% 35%, var(--paper) 55%, var(--edge) 135%) fixed var(--paper);
+  font:20px/1.55 "EB Garamond",Garamond,"Iowan Old Style",Georgia,serif;
+  padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom);
+  min-height:100vh;
+}
+/* зернистость бумаги */
+body::before{
+  content:""; position:fixed; inset:0; z-index:0; pointer-events:none; opacity:var(--grain);
+  mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .25 0 0 0 0 .12 0 0 0 .6 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+main{position:relative; z-index:1; max-width:640px; margin:0 auto; padding:34px 22px 64px}
+
+header{text-align:center; padding-bottom:18px; margin-bottom:6px;
+  border-bottom:3px double var(--rule)}
+h1{font:700 34px/1.15 "Old Standard TT",Georgia,serif; margin:0; letter-spacing:.01em}
+.sub{font-style:italic; color:var(--faded); margin-top:6px; font-size:17px}
+
+h2{font:italic 400 24px/1.2 "Old Standard TT",Georgia,serif; text-align:center;
+  margin:44px 0 20px; color:var(--ink)}
+h2::before{content:"❦"; display:block; font-style:normal; font-size:20px; color:var(--faded); margin-bottom:8px}
+
+article{padding:18px 0 16px; border-top:1px solid var(--rule)}
+section > h2 + article{border-top:0; padding-top:0}
+article h3{font:700 21px/1.3 "Old Standard TT",Georgia,serif; margin:0 0 7px}
+article p{margin:0 0 8px; text-align:justify; hyphens:auto; -webkit-hyphens:auto}
+.meta{display:flex; justify-content:space-between; gap:12px; font-size:16px; font-style:italic; color:var(--faded)}
+.meta a{color:var(--link); text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:3px}
+.meta a:hover,.meta a:focus-visible{text-decoration-thickness:2px; outline:none}
+
+.explore{margin-top:52px; padding-top:6px; border-top:3px double var(--rule)}
+.explore .note{font-style:italic; color:var(--faded); text-align:center; margin:-8px 0 20px; font-size:17px}
+
+footer{margin-top:50px; padding-top:14px; border-top:3px double var(--rule); text-align:center;
+  font-size:16px; color:var(--faded); font-style:italic}
+footer a{color:var(--link); margin:0 7px; display:inline-block; padding:2px 0; text-decoration:none; font-style:normal}
+footer a:hover{text-decoration:underline}
+.empty{padding:40px 0; text-align:center; font-style:italic; color:var(--faded)}
+::selection{background:var(--rule); color:var(--paper)}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>Воскресенье, 20 декабря</h1>
+  <div class="sub">Статей в выпуске: 18</div>
+</header>
+
+
+<section>
+  <h2>Искусственный интеллект</h2>
+  
+  <article>
+    <h3>How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)</h3>
+    <p>How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also…</p>
+    <div class="meta"><span>Simon Willison, 18:56</span><a href="https://simonwillison.net/2026/Dec/19/datasette-io/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Quoting Maciej Cegłowski</h3>
+    <p>There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities…</p>
+    <div class="meta"><span>Simon Willison, 16:53</span><a href="https://simonwillison.net/2026/Dec/19/maciej-ceglowski/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’</h3>
+    <p>An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”</p>
+    <div class="meta"><span>TechCrunch AI, 15:43</span><a href="https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?</h3>
+    <p>Anthropic said, &#34;We expect this approach to be unpopular.&#34;</p>
+    <div class="meta"><span>TechCrunch AI, 15:05</span><a href="https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+</section>
+
+<section>
+  <h2>Роботы и автоматизация</h2>
+  
+  <article>
+    <h3>California Compels Big Tech to Label Media to Reveal Deepfakes</h3>
+    <p>Generative AI has led to a global blight of deepfake media. In 2025, deepfake video impersonation scams on social media cost consumers and businesses an estimated US $1.73 billion , cybersecurity firm Surfshark says. The chairman of an Italian private bank mistakenly transferred € 95 million (US…</p>
+    <div class="meta"><span>IEEE Spectrum, 09:00</span><a href="https://spectrum.ieee.org/california-deepfake-law" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+</section>
+
+<section>
+  <h2>Авиация и двигатели</h2>
+  
+  <article>
+    <h3>Here’s How Much More Range The Boeing 787-9 Has Compared To The Airbus A330-900</h3>
+    <p>Both aircraft are capable of flying long distances, but which comes out on top?</p>
+    <div class="meta"><span>Simple Flying, 05:15</span><a href="https://simpleflying.com/how-much-more-range-boeing-787-9-vs-the-airbus-a330neo/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>The Pilot Mix-Up That Can Send Air Traffic Controllers Into Panic Over Flight Hijacking</h3>
+    <p>A single transponder mistake can trigger fighter jet scrambles. Discover why squawk 7500 causes such a serious aviation security response.</p>
+    <div class="meta"><span>Simple Flying, 03:00</span><a href="https://simpleflying.com/pilot-mix-up-send-air-traffic-controllers-panic-flight-hijacking/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>The FAA Findings That Made It Decide To Ban Airbus A220 Takeoffs In Frozen Fog</h3>
+    <p>A220 aircraft may not have experienced direct incidents, but the potential for catastrophe is too large to ignore.</p>
+    <div class="meta"><span>Simple Flying, 00:00</span><a href="https://simpleflying.com/faa-findings-decide-ban-airbus-a220-takeoffs-frozen-fog/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+</section>
+
+<section>
+  <h2>IT и хай-тек</h2>
+  
+  <article>
+    <h3>Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s</h3>
+    <p>Article URL: https://compute.cheap/models/deepseek-v4-1-flash Comments URL: https://news.ycombinator.com/item?id=50972876 Points: 446 # Comments: 204</p>
+    <div class="meta"><span>Hacker News, 21:44</span><a href="https://compute.cheap/models/deepseek-v4-1-flash" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q</h3>
+    <p>https://github.com/openai/math/tree/82134501e62799757b9ca899... Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 278 # Comments: 229</p>
+    <div class="meta"><span>Hacker News, 19:59</span><a href="https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code</h3>
+    <p>I&#39;m a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I&#39;ve been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific…</p>
+    <div class="meta"><span>Hacker News, 13:29</span><a href="https://news.ycombinator.com/item?id=50968353" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>The year AI got better, and the backlash got worse</h3>
+    <p>Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]</p>
+    <div class="meta"><span>The Verge, 10:00</span><a href="https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Of course AI can’t make GTA VI</h3>
+    <p>The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make…</p>
+    <div class="meta"><span>The Verge, 09:00</span><a href="https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Our favorite Installer things of 2026</h3>
+    <p>Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you&#39;re new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I&#39;ve been reading about Mira Murati and AI computers and professional stone…</p>
+    <div class="meta"><span>The Verge, 08:00</span><a href="https://www.theverge.com/tech/1059462/best-things-installer-2026" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Trump aims to cement lax methane rules for oil and gas</h3>
+    <p>The administration hopes to end a long battle over emissions from oilfield infrastructure.</p>
+    <div class="meta"><span>Ars Technica, 07:15</span><a href="https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+</section>
+
+
+
+
+
+<section class="explore">
+  <h2>Расширяем кругозор</h2>
+  <div class="note">Смежные темы: наука, энергетика, материалы, инженерия</div>
+  
+  <article>
+    <h3>Fully electric cars just outsold ICE cars in China over 12 months</h3>
+    <p>For the first time in China , fully electric cars outsold gas cars, diesels, and conventional hybrids combined over a full 12 months. And in November alone, more than half of the new cars sold in the world’s biggest auto market were fully electric. more…</p>
+    <div class="meta"><span>Electrek</span><a href="https://electrek.co/2026/12/11/fully-electric-cars-just-outsold-ice-cars-in-china-over-12-months/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Quantum weirdness could generate a kind of antigravity</h3>
+    <p>As an asteroid sails past Earth, our planet’s gravity bends its path. The asteroid tugs back, too, though Earth barely notices. Continue Reading Category: Physics , Science Tags: Gravity , Quantum Physics , Quantum Gravity , relativity</p>
+    <div class="meta"><span>New Atlas</span><a href="https://newatlas.com/physics/quantum-weirdness-antigravity/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>The super El Niño is spurring an ‘unprecedented’ surge of CO 2 in Earth’s atmosphere</h3>
+    <p>Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04094-9 Hot and dry conditions are weakening ecosystems’ ability to take up the greenhouse gas — a pattern that could worsen as temperatures rise.</p>
+    <div class="meta"><span>Nature News</span><a href="https://www.nature.com/articles/d41586-026-04094-9" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+</section>
+
+
+<footer>
+  <div>Прошлые выпуски</div>
+  <a href="../archive/2026-12-20.html">20.12</a><a href="../archive/2026-12-19.html">19.12</a><a href="../archive/2026-12-18.html">18.12</a><a href="../archive/2026-12-17.html">17.12</a><a href="../archive/2026-12-16.html">16.12</a><a href="../archive/2026-12-15.html">15.12</a><a href="../archive/2026-12-14.html">14.12</a><a href="../archive/2026-12-13.html">13.12</a><a href="../archive/2026-12-12.html">12.12</a><a href="../archive/2026-12-11.html">11.12</a><a href="../archive/2026-12-10.html">10.12</a>
+</footer>
+</main>
+</body>
+</html>
