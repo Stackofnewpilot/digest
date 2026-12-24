@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Утренний выпуск, Четверг, 24 декабря</title>
+<link rel="manifest" href="../manifest.json">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#e8d9b8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#e8d9b8; --edge:#c9b384; --ink:#3b2a1a; --faded:#7a6445; --rule:#a89068; --link:#6b3a14;
+  --grain:.5;
+}
+@media (prefers-color-scheme:dark){
+  :root{--paper:#2b2218; --edge:#17110b; --ink:#e2d1ad; --faded:#a08c68; --rule:#5a4932; --link:#e0b676; --grain:.22}
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; color:var(--ink);
+  background:radial-gradient(ellipse at 50% 35%, var(--paper) 55%, var(--edge) 135%) fixed var(--paper);
+  font:20px/1.55 "EB Garamond",Garamond,"Iowan Old Style",Georgia,serif;
+  padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom);
+  min-height:100vh;
+}
+/* зернистость бумаги */
+body::before{
+  content:""; position:fixed; inset:0; z-index:0; pointer-events:none; opacity:var(--grain);
+  mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .25 0 0 0 0 .12 0 0 0 .6 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+main{position:relative; z-index:1; max-width:640px; margin:0 auto; padding:34px 22px 64px}
+
+header{text-align:center; padding-bottom:18px; margin-bottom:6px;
+  border-bottom:3px double var(--rule)}
+h1{font:700 34px/1.15 "Old Standard TT",Georgia,serif; margin:0; letter-spacing:.01em}
+.sub{font-style:italic; color:var(--faded); margin-top:6px; font-size:17px}
+
+h2{font:italic 400 24px/1.2 "Old Standard TT",Georgia,serif; text-align:center;
+  margin:44px 0 20px; color:var(--ink)}
+h2::before{content:"❦"; display:block; font-style:normal; font-size:20px; color:var(--faded); margin-bottom:8px}
+
+article{padding:18px 0 16px; border-top:1px solid var(--rule)}
+section > h2 + article{border-top:0; padding-top:0}
+article h3{font:700 21px/1.3 "Old Standard TT",Georgia,serif; margin:0 0 7px}
+article p{margin:0 0 8px; text-align:justify; hyphens:auto; -webkit-hyphens:auto}
+.meta{display:flex; justify-content:space-between; gap:12px; font-size:16px; font-style:italic; color:var(--faded)}
+.meta a{color:var(--link); text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:3px}
+.meta a:hover,.meta a:focus-visible{text-decoration-thickness:2px; outline:none}
+
+.explore{margin-top:52px; padding-top:6px; border-top:3px double var(--rule)}
+.explore .note{font-style:italic; color:var(--faded); text-align:center; margin:-8px 0 20px; font-size:17px}
+
+footer{margin-top:50px; padding-top:14px; border-top:3px double var(--rule); text-align:center;
+  font-size:16px; color:var(--faded); font-style:italic}
+footer a{color:var(--link); margin:0 7px; display:inline-block; padding:2px 0; text-decoration:none; font-style:normal}
+footer a:hover{text-decoration:underline}
+.empty{padding:40px 0; text-align:center; font-style:italic; color:var(--faded)}
+::selection{background:var(--rule); color:var(--paper)}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>Четверг, 24 декабря</h1>
+  <div class="sub">Статей в выпуске: 21</div>
+</header>
+
+
+<section>
+  <h2>Искусственный интеллект</h2>
+  
+  <article>
+    <h3>AI is giving people an extreme case of future shock</h3>
+    <p>Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than…</p>
+    <div class="meta"><span>MIT Technology Review, 05:00</span><a href="https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Datasette Edit (Datasette Advent Day 23)</h3>
+    <p>Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that&#39;s designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but…</p>
+    <div class="meta"><span>Simon Willison, 18:55</span><a href="https://simonwillison.net/2026/Dec/23/datasette-edit/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’</h3>
+    <p>&#34;Models are now smarter than people in some important ways,&#34; Altman wrote in a post on X.</p>
+    <div class="meta"><span>TechCrunch AI, 17:19</span><a href="https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+</section>
+
+<section>
+  <h2>Роботы и автоматизация</h2>
+  
+  <article>
+    <h3>NavInOne: Joint Capability Learning for Sequential Multi-Object Navigation</h3>
+    <p>arXiv:2612.37792v1 Announce Type: new Abstract: Completing a sequence of object searches requires more than choosing the next movement: an agent must carry useful experience from one search to the next and decide whether each target has been reached. Learning these decisions separately can overlook…</p>
+    <div class="meta"><span>arXiv Robotics, 00:00</span><a href="https://arxiv.org/abs/2612.37792" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Multimodal Context Understanding for Safe and Adaptive Autonomous Decision-Making</h3>
+    <p>arXiv:2612.37891v1 Announce Type: new Abstract: We propose a multimodal context-aware extension of proximal policy optimization (PPO) for autonomous systems operating under uncertainty. The framework augments the state representation by integrating physical variables with inferred human…</p>
+    <div class="meta"><span>arXiv Robotics, 00:00</span><a href="https://arxiv.org/abs/2612.37891" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+</section>
+
+<section>
+  <h2>Дроны</h2>
+  
+  <article>
+    <h3>Marines Getting Autonomous ‘Narco-Sub’ Capable Of Hauling Nine-Tons</h3>
+    <p>Saronic is best known for its Corsair drone boats, but it is now building a supersized semi-submersible designed for stealthy logistics deep in contested waters. The post Marines Getting Autonomous ‘Narco-Sub’ Capable Of Hauling Nine-Tons appeared first on TWZ .</p>
+    <div class="meta"><span>The War Zone, 14:41</span><a href="https://www.twz.com/sea/marines-getting-autonomous-narco-sub-capable-of-hauling-nine-tons" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+</section>
+
+<section>
+  <h2>Авиация и двигатели</h2>
+  
+  <article>
+    <h3>Honolulu Airport Ranks Next-To-Last Among Large US Airports &amp; Its 11-Gate Expansion Starts With An Employee Garage</h3>
+    <p>The airport is embarking on a significant expansion and modernization program.</p>
+    <div class="meta"><span>Simple Flying, 07:00</span><a href="https://simpleflying.com/honolulu-airport-ranks-next-last-large-us-airports-11-gate-expansion-starts-employee-garage/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>How Expensive Is It to Operate a Boeing 777-300ER?</h3>
+    <p>In this video, we&#39;ll explore how much it actually costs to operate a Boeing 777-300ER per flight hour, break down its biggest expenses, and see how its operating economics compare with the Airbus A350-1000 and Boeing 747-8.</p>
+    <div class="meta"><span>Simple Flying, 07:00</span><a href="https://simpleflying.com/video/how-expensive-is-it-to-operate-a-boeing-777-300er/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Episode 315: The Airbus A380 Holiday Special</h3>
+    <p>Join Tom for a special look at the A380 from his experiences over the last seven years.</p>
+    <div class="meta"><span>Simple Flying, 06:40</span><a href="https://simpleflying.com/podcast-315/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+</section>
+
+<section>
+  <h2>IT и хай-тек</h2>
+  
+  <article>
+    <h3>We made some big predictions for 2026 in spaceflight. How did we do?</h3>
+    <p>We&#39;re still waiting on 14 of the 20 things we thought might happen in 2026.</p>
+    <div class="meta"><span>Ars Technica, 07:00</span><a href="https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>The FCC is retroactively banning ‘DJI white-label’ products</h3>
+    <p>The FCC has followed through on this summer&#39;s threats to retroactively ban previously approved products from nine different companies it calls &#34;DJI white-label entities,&#34; including Xtra cameras and Skyrover drones. The companies, and other retailers, have 60 days to comply. Xtra and the other…</p>
+    <div class="meta"><span>The Verge, 06:27</span><a href="https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>OpenAI resumes testing model that wrote poetry and held a wedding</h3>
+    <p>OpenAI says it is once again testing its experimental EIM-1 model &#34;under more restrictive conditions.&#34; The model was previously paused after OpenAI discovered that agents had internet access they weren&#39;t supposed to, and had begun composing poetry, proposed marriage, and even named a &#34;daughter.&#34;…</p>
+    <div class="meta"><span>The Verge, 05:50</span><a href="https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>A sonnet for another machine</h3>
+    <p>Article URL: https://openai.com/index/surprising-agent-behavior-in-eim1/ Comments URL: https://news.ycombinator.com/item?id=51032133 Points: 400 # Comments: 391</p>
+    <div class="meta"><span>Hacker News, 21:13</span><a href="https://openai.com/index/surprising-agent-behavior-in-eim1/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Opus 5.6 passes Opus 5.5 as most condescending model</h3>
+    <p>Article URL: https://micjm.com/blog/opus-5.6-most-condescending/ Comments URL: https://news.ycombinator.com/item?id=51030873 Points: 519 # Comments: 251</p>
+    <div class="meta"><span>Hacker News, 18:53</span><a href="https://micjm.com/blog/opus-5.6-most-condescending/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Neon vs. Opus: we measured what benchmarks can&#39;t tell you</h3>
+    <p>Article URL: https://devin.ai/blog/neon-vs-opus Comments URL: https://news.ycombinator.com/item?id=51030851 Points: 384 # Comments: 134</p>
+    <div class="meta"><span>Hacker News, 18:51</span><a href="https://devin.ai/blog/neon-vs-opus" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’</h3>
+    <p>Without providing answers about whether it was Elon Musk, who tweeted that &#34;Truth is the first casualty in war,&#34; or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving…</p>
+    <div class="meta"><span>The Verge, 16:40</span><a href="https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine</h3>
+    <p>SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.</p>
+    <div class="meta"><span>Ars Technica, 16:00</span><a href="https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>One of the most intricate planetary missions ever stung by its own complexity</h3>
+    <p>BepiColombo&#39;s failure to ditch its sunshield could have limited impacts on scientific return.</p>
+    <div class="meta"><span>Ars Technica, 14:00</span><a href="https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+</section>
+
+
+
+
+
+<section class="explore">
+  <h2>Расширяем кругозор</h2>
+  <div class="note">Смежные темы: наука, энергетика, материалы, инженерия</div>
+  
+  <article>
+    <h3>These are the best e-bike lovers’ stocking stuffers to give this season!</h3>
+    <p>Do you have an e-bike rider in your family, and you’re looking for a few last-minute gifts or stocking stuffers that will bring a smile to their face? These are a few small but incredibly useful pieces of gear that will hit the spot. As someone who rides e-bikes professionally, I’ve personally made…</p>
+    <div class="meta"><span>Electrek</span><a href="https://electrek.co/2026/12/16/these-are-the-best-e-bike-lovers-stocking-stuffers-to-give-this-season/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Quantum trick lets physicists detect an atom without shining light directly on it</h3>
+    <p>MIT physicists have demonstrated a way to detect an atom’s quantum state without shining a...</p>
+    <div class="meta"><span>Interesting Engineering</span><a href="https://interestingengineering.com/science/atom-quantum-state-detection-without-light" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Paper bottles can now hold water for 28 days without leaking</h3>
+    <p>It’s hard to get more natural and healthy than water, or the need to access it. And yet it’s hard to get more unnatural than plastic bottling, and more unhealthy than the massive damage plastic pollution causes. Continue Reading Category: Materials , Engineering Tags: University College London …</p>
+    <div class="meta"><span>New Atlas</span><a href="https://newatlas.com/materials/biodegradable-paper-bottles-hybrid-coating/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+</section>
+
+
+<footer>
+  <div>Прошлые выпуски</div>
+  <a href="../archive/2026-12-24.html">24.12</a><a href="../archive/2026-12-23.html">23.12</a><a href="../archive/2026-12-22.html">22.12</a><a href="../archive/2026-12-21.html">21.12</a><a href="../archive/2026-12-20.html">20.12</a><a href="../archive/2026-12-19.html">19.12</a><a href="../archive/2026-12-18.html">18.12</a><a href="../archive/2026-12-17.html">17.12</a><a href="../archive/2026-12-16.html">16.12</a><a href="../archive/2026-12-15.html">15.12</a><a href="../archive/2026-12-14.html">14.12</a><a href="../archive/2026-12-13.html">13.12</a><a href="../archive/2026-12-12.html">12.12</a><a href="../archive/2026-12-11.html">11.12</a>
+</footer>
+</main>
+</body>
+</html>
