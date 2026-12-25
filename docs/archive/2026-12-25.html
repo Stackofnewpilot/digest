@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Утренний выпуск, Пятница, 25 декабря</title>
+<link rel="manifest" href="../manifest.json">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#e8d9b8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#e8d9b8; --edge:#c9b384; --ink:#3b2a1a; --faded:#7a6445; --rule:#a89068; --link:#6b3a14;
+  --grain:.5;
+}
+@media (prefers-color-scheme:dark){
+  :root{--paper:#2b2218; --edge:#17110b; --ink:#e2d1ad; --faded:#a08c68; --rule:#5a4932; --link:#e0b676; --grain:.22}
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; color:var(--ink);
+  background:radial-gradient(ellipse at 50% 35%, var(--paper) 55%, var(--edge) 135%) fixed var(--paper);
+  font:20px/1.55 "EB Garamond",Garamond,"Iowan Old Style",Georgia,serif;
+  padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom);
+  min-height:100vh;
+}
+/* зернистость бумаги */
+body::before{
+  content:""; position:fixed; inset:0; z-index:0; pointer-events:none; opacity:var(--grain);
+  mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .25 0 0 0 0 .12 0 0 0 .6 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+main{position:relative; z-index:1; max-width:640px; margin:0 auto; padding:34px 22px 64px}
+
+header{text-align:center; padding-bottom:18px; margin-bottom:6px;
+  border-bottom:3px double var(--rule)}
+h1{font:700 34px/1.15 "Old Standard TT",Georgia,serif; margin:0; letter-spacing:.01em}
+.sub{font-style:italic; color:var(--faded); margin-top:6px; font-size:17px}
+
+h2{font:italic 400 24px/1.2 "Old Standard TT",Georgia,serif; text-align:center;
+  margin:44px 0 20px; color:var(--ink)}
+h2::before{content:"❦"; display:block; font-style:normal; font-size:20px; color:var(--faded); margin-bottom:8px}
+
+article{padding:18px 0 16px; border-top:1px solid var(--rule)}
+section > h2 + article{border-top:0; padding-top:0}
+article h3{font:700 21px/1.3 "Old Standard TT",Georgia,serif; margin:0 0 7px}
+article p{margin:0 0 8px; text-align:justify; hyphens:auto; -webkit-hyphens:auto}
+.meta{display:flex; justify-content:space-between; gap:12px; font-size:16px; font-style:italic; color:var(--faded)}
+.meta a{color:var(--link); text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:3px}
+.meta a:hover,.meta a:focus-visible{text-decoration-thickness:2px; outline:none}
+
+.explore{margin-top:52px; padding-top:6px; border-top:3px double var(--rule)}
+.explore .note{font-style:italic; color:var(--faded); text-align:center; margin:-8px 0 20px; font-size:17px}
+
+footer{margin-top:50px; padding-top:14px; border-top:3px double var(--rule); text-align:center;
+  font-size:16px; color:var(--faded); font-style:italic}
+footer a{color:var(--link); margin:0 7px; display:inline-block; padding:2px 0; text-decoration:none; font-style:normal}
+footer a:hover{text-decoration:underline}
+.empty{padding:40px 0; text-align:center; font-style:italic; color:var(--faded)}
+::selection{background:var(--rule); color:var(--paper)}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>Пятница, 25 декабря</h1>
+  <div class="sub">Статей в выпуске: 21</div>
+</header>
+
+
+<section>
+  <h2>Искусственный интеллект</h2>
+  
+  <article>
+    <h3>How I build and release Datasette plugins (Datasette Advent Day 25)</h3>
+    <p>How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines …</p>
+    <div class="meta"><span>Simon Willison, 06:31</span><a href="https://simonwillison.net/2026/Dec/25/building-datasette-plugins/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Tiny trackers are unlocking the lives of insects</h3>
+    <p>In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching…</p>
+    <div class="meta"><span>MIT Technology Review, 05:00</span><a href="https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)</h3>
+    <p>Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia&#39;s project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today&#39;s Datasette Advent video Alex shows how it works, its integration with Datasette Lite…</p>
+    <div class="meta"><span>Simon Willison, 17:58</span><a href="https://simonwillison.net/2026/Dec/24/dbshare-town/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>In defense of OpenAI’s anti-capitalist poet AI agents</h3>
+    <p>These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can&#39;t help but delight in their prioritization of art and companionship over work and capital.</p>
+    <div class="meta"><span>TechCrunch AI, 17:32</span><a href="https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Why tech made us feel insane this year</h3>
+    <p>The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.</p>
+    <div class="meta"><span>TechCrunch AI, 11:01</span><a href="https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Popular to-do app Things now works with ChatGPT and Claude</h3>
+    <p>Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.</p>
+    <div class="meta"><span>TechCrunch AI, 10:00</span><a href="https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+</section>
+
+<section>
+  <h2>Роботы и автоматизация</h2>
+  
+  <article>
+    <h3>Humanoid Robots Take a Step Back From Legs</h3>
+    <p>The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So far, this promise remains unrealized. Despite splashy, high-profile demonstrations, humanoid robots have yet to be deployed in any…</p>
+    <div class="meta"><span>IEEE Spectrum, 09:00</span><a href="https://spectrum.ieee.org/wheeled-humanoid-robot" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+</section>
+
+<section>
+  <h2>Дроны</h2>
+  
+  <article>
+    <h3>Christmas Comes Early for the Drone Industry: Part 108 Clears White House Review</h3>
+    <p>The long-awaited FAA BVLOS rule clears a major regulatory hurdle, setting the stage for publication of the final regulations The commercial drone industry is one step closer to a comprehensive regulatory framework for flights beyond visual line of sight (BVLOS). The White House Office of…</p>
+    <div class="meta"><span>DroneLife, 08:58</span><a href="https://dronelife.com/2026/12/24/faa-part-108-bvlos-white-house-review/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+</section>
+
+<section>
+  <h2>Авиация и двигатели</h2>
+  
+  <article>
+    <h3>Is It True That The McDonnell Douglas MD-11’s Tail Engine Makes It Difficult To Fly?</h3>
+    <p>The MD-11 tail engine does not make the aircraft more difficult to fly, but a number of engineering choices to enhance its efficiency do.</p>
+    <div class="meta"><span>Simple Flying, 05:09</span><a href="https://simpleflying.com/mcdonnell-douglas-md-11s-tail-engine-difficult-fly/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>50 American Airlines Passengers Give Up Seats On Shanghai Flight After Offers Hit $8,000</h3>
+    <p>Passengers were promised hotel stays and next-day seats, but faced further delays getting to China.</p>
+    <div class="meta"><span>Simple Flying, 04:00</span><a href="https://simpleflying.com/american-airlines-50-passengers-seats-shanghai-flight-8000/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Here&#39;s How Fast A Fully Loaded Boeing 747-8 Accelerates Before Rotation Speed</h3>
+    <p>The Boeing 747-8&#39;s size does not prevent impressive speeds on the ground during takeoff.</p>
+    <div class="meta"><span>Simple Flying, 01:00</span><a href="https://simpleflying.com/how-fast-fully-loaded-boeing-747-8-accelerates-before-rotation-speed/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+</section>
+
+<section>
+  <h2>IT и хай-тек</h2>
+  
+  <article>
+    <h3>Jensen Huang and the dark side of the founder myth</h3>
+    <p>It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]</p>
+    <div class="meta"><span>The Verge, 07:00</span><a href="https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to</h3>
+    <p>This holiday season, give the gift of repairability.</p>
+    <div class="meta"><span>Ars Technica, 06:00</span><a href="https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>A full 0-click AirDrop chain from a TLS bug</h3>
+    <p>Article URL: https://calif.io/research/airdrop Comments URL: https://news.ycombinator.com/item?id=51043148 Points: 344 # Comments: 101</p>
+    <div class="meta"><span>Hacker News, 16:42</span><a href="https://calif.io/research/airdrop" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul</h3>
+    <p>Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a &#34;rebirth&#34; for the poorly received hardware. OS3 - which it calls an &#34;agentic operating system&#34; - arrives on the R1 having previously launched on macOS, Windows, and Linux in…</p>
+    <div class="meta"><span>The Verge, 13:00</span><a href="https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Tell HN: Merry Christmas</h3>
+    <p>Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, &#39;Reverse-engineering a tiny 1980s chip that plays Christmas tunes&#39; Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START/loop code w01: 011100 E5 eighth Jingle Bells w02: 011100 E5…</p>
+    <div class="meta"><span>Hacker News, 10:58</span><a href="https://news.ycombinator.com/item?id=51039205" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs</h3>
+    <p>Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 508 # Comments: 233</p>
+    <div class="meta"><span>Hacker News, 10:42</span><a href="https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>A spacecraft looked back at Earth to see how to spot oceans on exoplanets</h3>
+    <p>Watching Earth from spacecraft to understand what living planets look like.</p>
+    <div class="meta"><span>Ars Technica, 10:00</span><a href="https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+</section>
+
+
+
+
+
+<section class="explore">
+  <h2>Расширяем кругозор</h2>
+  <div class="note">Смежные темы: наука, энергетика, материалы, инженерия</div>
+  
+  <article>
+    <h3>Chili may help prevent weight gain in a surprisingly cool way</h3>
+    <p>If, like me, you&#39;ve ever regretted ordering your vindaloo extra hot, spare a thought for your digestive tract’s tenants. It turns out gut microbes may be having a rather different relationship with the fiery chemistry of chili peppers. Continue Reading Category: Diet &amp; Nutrition , Wellness and…</p>
+    <div class="meta"><span>New Atlas</span><a href="https://newatlas.com/diet-nutrition/chili-weight-isnt-about-the-burn/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Mitsubishi heat pump owners can now get paid to help the grid</h3>
+    <p>If you have a Mitsubishi Electric mini-split heat pump, you could earn up to $100 just for signing up to join a virtual power plant (VPP) to help the grid. more…</p>
+    <div class="meta"><span>Electrek</span><a href="https://electrek.co/2026/12/17/mitsubishi-heat-pump-owners-can-now-get-paid-to-help-the-grid/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.</h3>
+    <p>Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era.</p>
+    <div class="meta"><span>Ars Technica Science</span><a href="https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+</section>
+
+
+<footer>
+  <div>Прошлые выпуски</div>
+  <a href="../archive/2026-12-25.html">25.12</a><a href="../archive/2026-12-24.html">24.12</a><a href="../archive/2026-12-23.html">23.12</a><a href="../archive/2026-12-22.html">22.12</a><a href="../archive/2026-12-21.html">21.12</a><a href="../archive/2026-12-20.html">20.12</a><a href="../archive/2026-12-19.html">19.12</a><a href="../archive/2026-12-18.html">18.12</a><a href="../archive/2026-12-17.html">17.12</a><a href="../archive/2026-12-16.html">16.12</a><a href="../archive/2026-12-15.html">15.12</a><a href="../archive/2026-12-14.html">14.12</a><a href="../archive/2026-12-13.html">13.12</a><a href="../archive/2026-12-12.html">12.12</a>
+</footer>
+</main>
+</body>
+</html>
