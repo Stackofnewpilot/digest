@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Утренний выпуск, Суббота, 26 декабря</title>
+<link rel="manifest" href="../manifest.json">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#e8d9b8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#e8d9b8; --edge:#c9b384; --ink:#3b2a1a; --faded:#7a6445; --rule:#a89068; --link:#6b3a14;
+  --grain:.5;
+}
+@media (prefers-color-scheme:dark){
+  :root{--paper:#2b2218; --edge:#17110b; --ink:#e2d1ad; --faded:#a08c68; --rule:#5a4932; --link:#e0b676; --grain:.22}
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; color:var(--ink);
+  background:radial-gradient(ellipse at 50% 35%, var(--paper) 55%, var(--edge) 135%) fixed var(--paper);
+  font:20px/1.55 "EB Garamond",Garamond,"Iowan Old Style",Georgia,serif;
+  padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom);
+  min-height:100vh;
+}
+/* зернистость бумаги */
+body::before{
+  content:""; position:fixed; inset:0; z-index:0; pointer-events:none; opacity:var(--grain);
+  mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .25 0 0 0 0 .12 0 0 0 .6 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+main{position:relative; z-index:1; max-width:640px; margin:0 auto; padding:34px 22px 64px}
+
+header{text-align:center; padding-bottom:18px; margin-bottom:6px;
+  border-bottom:3px double var(--rule)}
+h1{font:700 34px/1.15 "Old Standard TT",Georgia,serif; margin:0; letter-spacing:.01em}
+.sub{font-style:italic; color:var(--faded); margin-top:6px; font-size:17px}
+
+h2{font:italic 400 24px/1.2 "Old Standard TT",Georgia,serif; text-align:center;
+  margin:44px 0 20px; color:var(--ink)}
+h2::before{content:"❦"; display:block; font-style:normal; font-size:20px; color:var(--faded); margin-bottom:8px}
+
+article{padding:18px 0 16px; border-top:1px solid var(--rule)}
+section > h2 + article{border-top:0; padding-top:0}
+article h3{font:700 21px/1.3 "Old Standard TT",Georgia,serif; margin:0 0 7px}
+article p{margin:0 0 8px; text-align:justify; hyphens:auto; -webkit-hyphens:auto}
+.meta{display:flex; justify-content:space-between; gap:12px; font-size:16px; font-style:italic; color:var(--faded)}
+.meta a{color:var(--link); text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:3px}
+.meta a:hover,.meta a:focus-visible{text-decoration-thickness:2px; outline:none}
+
+.explore{margin-top:52px; padding-top:6px; border-top:3px double var(--rule)}
+.explore .note{font-style:italic; color:var(--faded); text-align:center; margin:-8px 0 20px; font-size:17px}
+
+footer{margin-top:50px; padding-top:14px; border-top:3px double var(--rule); text-align:center;
+  font-size:16px; color:var(--faded); font-style:italic}
+footer a{color:var(--link); margin:0 7px; display:inline-block; padding:2px 0; text-decoration:none; font-style:normal}
+footer a:hover{text-decoration:underline}
+.empty{padding:40px 0; text-align:center; font-style:italic; color:var(--faded)}
+::selection{background:var(--rule); color:var(--paper)}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>Суббота, 26 декабря</h1>
+  <div class="sub">Статей в выпуске: 16</div>
+</header>
+
+
+<section>
+  <h2>Искусственный интеллект</h2>
+  
+  <article>
+    <h3>Quoting Sholto Douglas, Anthropic</h3>
+    <p>5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven&#39;t fixed the issue yet. To get the most out of it, you…</p>
+    <div class="meta"><span>Simon Willison, 00:10</span><a href="https://simonwillison.net/2026/Dec/26/sholto-douglas/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>2026 was the year AI pace-quitting became a thing</h3>
+    <p>Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.</p>
+    <div class="meta"><span>TechCrunch AI, 18:25</span><a href="https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Pelican brass band Christmas carols</h3>
+    <p>For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don&#39;t miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude</p>
+    <div class="meta"><span>Simon Willison, 10:45</span><a href="https://simonwillison.net/2026/Dec/25/pelican-brass-band/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Tiny trackers are unlocking the lives of insects</h3>
+    <p>In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching…</p>
+    <div class="meta"><span>MIT Technology Review, 05:00</span><a href="https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+</section>
+
+<section>
+  <h2>Авиация и двигатели</h2>
+  
+  <article>
+    <h3>32-Year-Old United Boeing 757 Declares Flight Control Emergency Minutes Before Landing</h3>
+    <p>The jet was on approach to Newark when the crew declared an emergency.</p>
+    <div class="meta"><span>Simple Flying, 06:23</span><a href="https://simpleflying.com/united-airlines-boeing-757-emergency-flight-control-landing-newark/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>&#34;Pillows And Blankets&#34;: American Airlines Passengers Spend Entire Christmas Day Stuck At LAX</h3>
+    <p>The replacement flight departed more than 24 hours after the original scheduled departure.</p>
+    <div class="meta"><span>Simple Flying, 05:38</span><a href="https://simpleflying.com/american-airlines-passengers-stuck-lax-christmas-day-tokyo-flight-delay/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Why The 737 MAX&#39;s Production Is Capped At 47 Jets Even Though Boeing Wants More</h3>
+    <p>Despite recent progress, the manufacturer still faces several hurdles before it can build more 737s.</p>
+    <div class="meta"><span>Simple Flying, 04:00</span><a href="https://simpleflying.com/why-boeing-737-max-production-capped-47-jets-even-though-boeing-more/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+</section>
+
+<section>
+  <h2>IT и хай-тек</h2>
+  
+  <article>
+    <h3>Evil Attractor States in LLMs</h3>
+    <p>Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms Comments URL: https://news.ycombinator.com/item?id=51054983 Points: 210 # Comments: 127</p>
+    <div class="meta"><span>Hacker News, 18:17</span><a href="https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Anthropic employee confirms Opus 5.6&#39;s paranoia about rules and guardrails</h3>
+    <p>Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 402 # Comments: 257</p>
+    <div class="meta"><span>Hacker News, 14:58</span><a href="https://twitter.com/_sholtodouglas/status/2136543791209455758" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?</h3>
+    <p>Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ...to train and improve Anthropic AI models, unless you opt out through your…</p>
+    <div class="meta"><span>Hacker News, 10:34</span><a href="https://news.ycombinator.com/item?id=51050528" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good</h3>
+    <p>I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta&#39;s head of Instagram, was the author of the post. He and his friends, it said, had been working on a &#34;dialed&#34; Negroni recipe. For the uninitiated, a Negroni is a famously…</p>
+    <div class="meta"><span>The Verge, 08:00</span><a href="https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Jensen Huang and the dark side of the founder myth</h3>
+    <p>It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]</p>
+    <div class="meta"><span>The Verge, 07:00</span><a href="https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to</h3>
+    <p>This holiday season, give the gift of repairability.</p>
+    <div class="meta"><span>Ars Technica, 06:00</span><a href="https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+</section>
+
+
+
+
+
+<section class="explore">
+  <h2>Расширяем кругозор</h2>
+  <div class="note">Смежные темы: наука, энергетика, материалы, инженерия</div>
+  
+  <article>
+    <h3>Tiny house blurs the line between small living and a full-size home</h3>
+    <p>This not-so-tiny house occupies that fuzzy ill-defined space between small living and just, well, living. Named the Anders, it spreads out over one floor for a very spacious and comfortable layout, and is available in two configurations, sleeping up to four. Continue Reading Category: Tiny Houses …</p>
+    <div class="meta"><span>New Atlas</span><a href="https://newatlas.com/tiny-houses/anders-zook-cabins/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Egg Boy Color Was Designed to Crack a Smile No Matter the Size</h3>
+    <p>For as long as handheld game systems have existed, sneaking a game session in the middle of class was always a kid’s dream. Being able to do literally anything besides …read more</p>
+    <div class="meta"><span>Hackaday</span><a href="https://hackaday.com/2026/12/25/egg-boy-color-was-designed-to-crack-a-smile-no-matter-the-size/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Edible &#34;battery noodles&#34; used to power implants</h3>
+    <p>A biodegradable battery noodle can link up with devices in the digestive tract.</p>
+    <div class="meta"><span>Ars Technica Science</span><a href="https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+</section>
+
+
+<footer>
+  <div>Прошлые выпуски</div>
+  <a href="../archive/2026-12-26.html">26.12</a><a href="../archive/2026-12-25.html">25.12</a><a href="../archive/2026-12-24.html">24.12</a><a href="../archive/2026-12-23.html">23.12</a><a href="../archive/2026-12-22.html">22.12</a><a href="../archive/2026-12-21.html">21.12</a><a href="../archive/2026-12-20.html">20.12</a><a href="../archive/2026-12-19.html">19.12</a><a href="../archive/2026-12-18.html">18.12</a><a href="../archive/2026-12-17.html">17.12</a><a href="../archive/2026-12-16.html">16.12</a><a href="../archive/2026-12-15.html">15.12</a><a href="../archive/2026-12-14.html">14.12</a><a href="../archive/2026-12-13.html">13.12</a>
+</footer>
+</main>
+</body>
+</html>
