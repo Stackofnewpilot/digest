@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Утренний выпуск, Четверг, 31 декабря</title>
+<link rel="manifest" href="../manifest.json">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#e8d9b8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#e8d9b8; --edge:#c9b384; --ink:#3b2a1a; --faded:#7a6445; --rule:#a89068; --link:#6b3a14;
+  --grain:.5;
+}
+@media (prefers-color-scheme:dark){
+  :root{--paper:#2b2218; --edge:#17110b; --ink:#e2d1ad; --faded:#a08c68; --rule:#5a4932; --link:#e0b676; --grain:.22}
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; color:var(--ink);
+  background:radial-gradient(ellipse at 50% 35%, var(--paper) 55%, var(--edge) 135%) fixed var(--paper);
+  font:20px/1.55 "EB Garamond",Garamond,"Iowan Old Style",Georgia,serif;
+  padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom);
+  min-height:100vh;
+}
+/* зернистость бумаги */
+body::before{
+  content:""; position:fixed; inset:0; z-index:0; pointer-events:none; opacity:var(--grain);
+  mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .25 0 0 0 0 .12 0 0 0 .6 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+main{position:relative; z-index:1; max-width:640px; margin:0 auto; padding:34px 22px 64px}
+
+header{text-align:center; padding-bottom:18px; margin-bottom:6px;
+  border-bottom:3px double var(--rule)}
+h1{font:700 34px/1.15 "Old Standard TT",Georgia,serif; margin:0; letter-spacing:.01em}
+.sub{font-style:italic; color:var(--faded); margin-top:6px; font-size:17px}
+
+h2{font:italic 400 24px/1.2 "Old Standard TT",Georgia,serif; text-align:center;
+  margin:44px 0 20px; color:var(--ink)}
+h2::before{content:"❦"; display:block; font-style:normal; font-size:20px; color:var(--faded); margin-bottom:8px}
+
+article{padding:18px 0 16px; border-top:1px solid var(--rule)}
+section > h2 + article{border-top:0; padding-top:0}
+article h3{font:700 21px/1.3 "Old Standard TT",Georgia,serif; margin:0 0 7px}
+article p{margin:0 0 8px; text-align:justify; hyphens:auto; -webkit-hyphens:auto}
+.meta{display:flex; justify-content:space-between; gap:12px; font-size:16px; font-style:italic; color:var(--faded)}
+.meta a{color:var(--link); text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:3px}
+.meta a:hover,.meta a:focus-visible{text-decoration-thickness:2px; outline:none}
+
+.explore{margin-top:52px; padding-top:6px; border-top:3px double var(--rule)}
+.explore .note{font-style:italic; color:var(--faded); text-align:center; margin:-8px 0 20px; font-size:17px}
+
+footer{margin-top:50px; padding-top:14px; border-top:3px double var(--rule); text-align:center;
+  font-size:16px; color:var(--faded); font-style:italic}
+footer a{color:var(--link); margin:0 7px; display:inline-block; padding:2px 0; text-decoration:none; font-style:normal}
+footer a:hover{text-decoration:underline}
+.empty{padding:40px 0; text-align:center; font-style:italic; color:var(--faded)}
+::selection{background:var(--rule); color:var(--paper)}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>Четверг, 31 декабря</h1>
+  <div class="sub">Статей в выпуске: 21</div>
+</header>
+
+
+<section>
+  <h2>Искусственный интеллект</h2>
+  
+  <article>
+    <h3>How to get the AI pop-ups in your Google Docs to go away</h3>
+    <p>Here&#39;s what you need to do to get those pesky &#34;write with Gemini&#34; pop-ups to go away.</p>
+    <div class="meta"><span>TechCrunch AI, 10:27</span><a href="https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Quoting Helen Toner</h3>
+    <p>If Google&#39;s model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. — Helen Toner , responding to Google&#39;s…</p>
+    <div class="meta"><span>Simon Willison, 07:44</span><a href="https://simonwillison.net/2026/Dec/30/helen-toner/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+</section>
+
+<section>
+  <h2>Роботы и автоматизация</h2>
+  
+  <article>
+    <h3>Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI</h3>
+    <p>Anyware Robotics pairs foundation models with Instinct memory and Pixmo robots to turn 90% AI demos into reliable 99.9% industrial labor. The post Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI appeared first on The Robot Report .</p>
+    <div class="meta"><span>The Robot Report, 16:19</span><a href="https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>11 Engineering Milestones to Expect in 2027</h3>
+    <p>Sunlike Fusion Reactors Practical fusion reactors have been an elusive goal for decades. But in 2027, two test facilities may finally demonstrate net energy generation. In Devens, Mass., Commonwealth Fusion Systems plans to switch on its Sparc test reactor. If successful, it will be the first…</p>
+    <div class="meta"><span>IEEE Spectrum, 10:00</span><a href="https://spectrum.ieee.org/engineering-milestones-in-2027" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Top Tech 2027</h3>
+    <p>2026 will go down as one of the weirder years in tech. On the doorstep of 2027, nobody is quite sure what to expect. But let’s make a few predictions nonetheless. Much of the activity this year will revolve around either keeping the AI boom going—like power-grid-aware data centers and faster and…</p>
+    <div class="meta"><span>IEEE Spectrum, 08:51</span><a href="https://spectrum.ieee.org/special-reports/top-tech-2027/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+</section>
+
+<section>
+  <h2>Дроны</h2>
+  
+  <article>
+    <h3>SkyfireAI’s Annual Drone Industry Predictions: What’s Ahead for 2027?</h3>
+    <p>For the fourth year running, DRONELIFE is pleased to present SkyfireAI‘s Matt Sloane and his annual predictions for the drone industry. Looking back at his forecasts for 2024, 2025, and 2026, Matt has had a remarkably good track record. Now, after one of the most transformative years in the…</p>
+    <div class="meta"><span>DroneLife, 15:00</span><a href="https://dronelife.com/2026/12/30/2027-drone-industry-predictions-skyfireai/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>DJI says goodbye to four drones that changed commercial flying</h3>
+    <p>Some DJI drones are remembered for changing the way people fly. Others are remembered for changing the way entire industries work. The Phantom 4 RTK, Phantom 4 Multispectral, and Mavic 2 Enterprise Advanced belong firmly in the second category. And if you still have one of them in your equipment…</p>
+    <div class="meta"><span>DroneDJ, 14:09</span><a href="https://dronedj.com/2026/12/30/dji-phantom-4-drone-support/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Cuba’s Drone Program: What We Know About the Threat Cited by the US</h3>
+    <p>US military strikes on Cuba highlight the growing role of drone technology in national security and the challenges of assessing unmanned systems capabilities. The US military strikes on Cuba on December 28 have placed drone technology at the center of a major international security debate. The…</p>
+    <div class="meta"><span>DroneLife, 10:33</span><a href="https://dronelife.com/2026/12/30/cuba-drone-program-us-security-threat/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Drone Industry Predictions for 2027: What Industry Leaders Are Watching</h3>
+    <p>From intelligent aircraft and autonomous fleets to industry consolidation, eleven industry experts share their expectations for the year ahead. Will 2027 be the year the drone industry delivers on its promise? In the first two installments of DRONELIFE’s year-end series, industry leaders reflected…</p>
+    <div class="meta"><span>DroneLife, 10:02</span><a href="https://dronelife.com/2026/12/30/drone-industry-predictions-2027/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+</section>
+
+<section>
+  <h2>Авиация и двигатели</h2>
+  
+  <article>
+    <h3>We Tracked The World&#39;s Busiest Boeing 777-300ERs For A Week: One Flew 27 Times, Another Spent 128 Hours In The Air</h3>
+    <p>Certification delays and strong widebody demand are keeping aging 777-300ERs in demanding service longer than planned.</p>
+    <div class="meta"><span>Simple Flying, 07:00</span><a href="https://simpleflying.com/worlds-busiest-boeing-777-300ers-week/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>What Airbus Sacrificed to Make the A350-900ULR Fly 9,700 Nautical Miles</h3>
+    <p>In this video, we&#39;ll explore how Airbus extended the A350&#39;s range without adding conventional auxiliary fuel tanks, why Singapore Airlines sacrificed hundreds of potential passengers and valuable cargo space, and how this engineering approach helped transform ultra-long-haul aviation.</p>
+    <div class="meta"><span>Simple Flying, 07:00</span><a href="https://simpleflying.com/video/what-airbus-sacrificed-to-make-the-a350-900ulr-fly-9-700-nautical-miles/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Why Does The Boeing 787-10 Beat Both The Airbus A330-900neo &amp; The 787-9 At $19.54 Per Seat-Hour?</h3>
+    <p>Discover how aircraft capacity, fuel efficiency and operating economics give the largest Dreamliner a surprising cost advantage.</p>
+    <div class="meta"><span>Simple Flying, 04:00</span><a href="https://simpleflying.com/why-boeing-787-10-beat-both-airbus-a330-900neo-787-9-19-per-seat-hour/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+</section>
+
+<section>
+  <h2>IT и хай-тек</h2>
+  
+  <article>
+    <h3>2026’s biggest power play</h3>
+    <p>At the start of the year, Meta&#39;s new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans…</p>
+    <div class="meta"><span>The Verge, 07:00</span><a href="https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Trump signs ban on prediction market gambling involving war and death</h3>
+    <p>On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The CFTC had the power to block wagers on activities…</p>
+    <div class="meta"><span>The Verge, 13:25</span><a href="https://www.theverge.com/news/1063637/death-bets-prediction-market-law" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Ladybird is now available for Windows</h3>
+    <p>Article URL: https://ladybird.org/posts/windows-alpha/ Comments URL: https://news.ycombinator.com/item?id=51120999 Points: 1180 # Comments: 545</p>
+    <div class="meta"><span>Hacker News, 11:50</span><a href="https://ladybird.org/posts/windows-alpha/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>How LLMs work, an intuitive and visual guide</h3>
+    <p>Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 1049 # Comments: 226</p>
+    <div class="meta"><span>Hacker News, 11:38</span><a href="https://www.jonathanlhuang.com/llms/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Snapchat will add a 90-minute time limit for teens as part of child safety settlement</h3>
+    <p>Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In an announcement on Wednesday, Snapchat says it will pay $350 million to the 39…</p>
+    <div class="meta"><span>The Verge, 10:23</span><a href="https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Customers paid the price for smart gadget companies’ growing pains in 2026</h3>
+    <p>Op-ed: A fridge should keep food cold, even without the latest software.</p>
+    <div class="meta"><span>Ars Technica, 08:00</span><a href="https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+</section>
+
+
+
+
+
+<section class="explore">
+  <h2>Расширяем кругозор</h2>
+  <div class="note">Смежные темы: наука, энергетика, материалы, инженерия</div>
+  
+  <article>
+    <h3>These were the absolute biggest e-bike news stories of the year</h3>
+    <p>It’s been another wild year in the world of electric bikes. And while we’ve seen plenty of exciting new e-bike launches, impressive technological advancements, and increasingly affordable models hitting the market, some of the biggest e-bike stories of 2026 didn’t have much to do with new bikes at…</p>
+    <div class="meta"><span>Electrek</span><a href="https://electrek.co/2026/12/28/these-were-the-absolute-biggest-e-bike-news-stories-of-the-year/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Improving our historical record</h3>
+    <p>Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04093-w Causal relationships.</p>
+    <div class="meta"><span>Nature News</span><a href="https://www.nature.com/articles/d41586-026-04093-w" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>New electrode could allow halide-ion batteries to overthrow lithium-ion</h3>
+    <p>Halide-ion batteries are considered potential successors to lithium-ion batteries due to the abundance of their raw materials and their high theoretical energy densities. However, one critical flaw has hindered their ascension to the battery throne; they tend to self-destruct, degrading their…</p>
+    <div class="meta"><span>New Atlas</span><a href="https://newatlas.com/energy/new-electrodes-halide-ion-batteries/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+</section>
+
+
+<footer>
+  <div>Прошлые выпуски</div>
+  <a href="../archive/2026-12-31.html">31.12</a><a href="../archive/2026-12-30.html">30.12</a><a href="../archive/2026-12-29.html">29.12</a><a href="../archive/2026-12-28.html">28.12</a><a href="../archive/2026-12-27.html">27.12</a><a href="../archive/2026-12-26.html">26.12</a><a href="../archive/2026-12-25.html">25.12</a><a href="../archive/2026-12-24.html">24.12</a><a href="../archive/2026-12-23.html">23.12</a><a href="../archive/2026-12-22.html">22.12</a><a href="../archive/2026-12-21.html">21.12</a><a href="../archive/2026-12-20.html">20.12</a><a href="../archive/2026-12-19.html">19.12</a><a href="../archive/2026-12-18.html">18.12</a>
+</footer>
+</main>
+</body>
+</html>
