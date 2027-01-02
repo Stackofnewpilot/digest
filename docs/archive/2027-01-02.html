@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Утренний выпуск, Суббота, 2 января</title>
+<link rel="manifest" href="../manifest.json">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#e8d9b8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#e8d9b8; --edge:#c9b384; --ink:#3b2a1a; --faded:#7a6445; --rule:#a89068; --link:#6b3a14;
+  --grain:.5;
+}
+@media (prefers-color-scheme:dark){
+  :root{--paper:#2b2218; --edge:#17110b; --ink:#e2d1ad; --faded:#a08c68; --rule:#5a4932; --link:#e0b676; --grain:.22}
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; color:var(--ink);
+  background:radial-gradient(ellipse at 50% 35%, var(--paper) 55%, var(--edge) 135%) fixed var(--paper);
+  font:20px/1.55 "EB Garamond",Garamond,"Iowan Old Style",Georgia,serif;
+  padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom);
+  min-height:100vh;
+}
+/* зернистость бумаги */
+body::before{
+  content:""; position:fixed; inset:0; z-index:0; pointer-events:none; opacity:var(--grain);
+  mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .25 0 0 0 0 .12 0 0 0 .6 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+main{position:relative; z-index:1; max-width:640px; margin:0 auto; padding:34px 22px 64px}
+
+header{text-align:center; padding-bottom:18px; margin-bottom:6px;
+  border-bottom:3px double var(--rule)}
+h1{font:700 34px/1.15 "Old Standard TT",Georgia,serif; margin:0; letter-spacing:.01em}
+.sub{font-style:italic; color:var(--faded); margin-top:6px; font-size:17px}
+
+h2{font:italic 400 24px/1.2 "Old Standard TT",Georgia,serif; text-align:center;
+  margin:44px 0 20px; color:var(--ink)}
+h2::before{content:"❦"; display:block; font-style:normal; font-size:20px; color:var(--faded); margin-bottom:8px}
+
+article{padding:18px 0 16px; border-top:1px solid var(--rule)}
+section > h2 + article{border-top:0; padding-top:0}
+article h3{font:700 21px/1.3 "Old Standard TT",Georgia,serif; margin:0 0 7px}
+article p{margin:0 0 8px; text-align:justify; hyphens:auto; -webkit-hyphens:auto}
+.meta{display:flex; justify-content:space-between; gap:12px; font-size:16px; font-style:italic; color:var(--faded)}
+.meta a{color:var(--link); text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:3px}
+.meta a:hover,.meta a:focus-visible{text-decoration-thickness:2px; outline:none}
+
+.explore{margin-top:52px; padding-top:6px; border-top:3px double var(--rule)}
+.explore .note{font-style:italic; color:var(--faded); text-align:center; margin:-8px 0 20px; font-size:17px}
+
+footer{margin-top:50px; padding-top:14px; border-top:3px double var(--rule); text-align:center;
+  font-size:16px; color:var(--faded); font-style:italic}
+footer a{color:var(--link); margin:0 7px; display:inline-block; padding:2px 0; text-decoration:none; font-style:normal}
+footer a:hover{text-decoration:underline}
+.empty{padding:40px 0; text-align:center; font-style:italic; color:var(--faded)}
+::selection{background:var(--rule); color:var(--paper)}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>Суббота, 2 января</h1>
+  <div class="sub">Статей в выпуске: 20</div>
+</header>
+
+
+<section>
+  <h2>Искусственный интеллект</h2>
+  
+  <article>
+    <h3>No more trivial problems</h3>
+    <p>I used to joke that if a programmer said something was &#34;trivial&#34; it meant they knew how to build it, and &#34;non-trivial&#34; meant they did not know how to build it. Sadly that joke doesn&#39;t work so well any more, because imagination-class models make almost everything &#34;trivial&#34; by that definition. Tags…</p>
+    <div class="meta"><span>Simon Willison, 04:01</span><a href="https://simonwillison.net/2027/Jan/2/trivial/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>How to regain control of your feed if you’re sticking with social media</h3>
+    <p>Quitting social media is easier said than done. But, if you&#39;re tired of your feeds and aren&#39;t ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.</p>
+    <div class="meta"><span>TechCrunch AI, 13:00</span><a href="https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Until breathing feels good</h3>
+    <p>“Potential homicide on a farm,” Huxley says from the wallscreen. “Three suspects, all of them still on site. Come on, Cu. The fresh air will do you good.” He signs it simultaneously, either to butter her up or because he has his daughter this week and his hands are in the habit. Cu’s lost track…</p>
+    <div class="meta"><span>MIT Technology Review, 05:00</span><a href="https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+</section>
+
+<section>
+  <h2>Роботы и автоматизация</h2>
+  
+  <article>
+    <h3>The Trillion-Dollar Dead Heat in R&amp;D Spending</h3>
+    <p>The two largest economies in the world are those of the United States and China, whose economy overtook Japan’s around 2010. Not surprisingly, the U.S. and China are the two largest spenders on research and development. In fact, the two spent almost the exact same amount on R&amp;D in 2024, if you…</p>
+    <div class="meta"><span>IEEE Spectrum, 09:00</span><a href="https://spectrum.ieee.org/rd-spending" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+</section>
+
+<section>
+  <h2>Дроны</h2>
+  
+  <article>
+    <h3>DJI’s latest enterprise drone updates focus on regulatory compliance</h3>
+    <p>DJI is giving its enterprise drone lineup another round of software attention, with new firmware updates arriving for the Matrice 400, Mavic 3 Enterprise series, Matrice 4 series and Matrice 5T. The updates share a common theme: adding features to meet regulatory requirements in certain regions…</p>
+    <div class="meta"><span>DroneDJ, 06:46</span><a href="https://dronedj.com/2027/01/01/dji-matrice-enterprise-drone-firmware/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+</section>
+
+<section>
+  <h2>Авиация и двигатели</h2>
+  
+  <article>
+    <h3>Why The Boeing 737&#39;s Flat-Bottomed Engines Exist</h3>
+    <p>How design decisions made six decades ago still shape the 737 today.</p>
+    <div class="meta"><span>Simple Flying, 04:00</span><a href="https://simpleflying.com/why-boeing-737-flat-bottomed-engines-exist/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Southwest Airlines Flyer Praises CEO After Cold Email, But Still Faults “Lack Of Empathy&#34;</h3>
+    <p>Southwest has made amends with the passenger, but he still intends to raise concerns with senior management.</p>
+    <div class="meta"><span>Simple Flying, 21:40</span><a href="https://simpleflying.com/southwest-airlines-flyer-praises-ceo-cold-email-still-faults-lack-empathy/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Where Did Delta Air Lines&#39; Boeing 747s Come From?</h3>
+    <p>Delta Air Lines retired the Boeing 747 for good in December 2017.</p>
+    <div class="meta"><span>Simple Flying, 21:00</span><a href="https://simpleflying.com/where-delta-air-lines-boeing-747s-came-from/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+</section>
+
+<section>
+  <h2>IT и хай-тек</h2>
+  
+  <article>
+    <h3>2026 in LLMs: The year of tools in a loop</h3>
+    <p>Article URL: https://simonwillison.net/2027/Jan/1/2026-in-llms/ Comments URL: https://news.ycombinator.com/item?id=51154827 Points: 295 # Comments: 142</p>
+    <div class="meta"><span>Hacker News, 20:14</span><a href="https://simonwillison.net/2027/Jan/1/2026-in-llms/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Plaud says a hacker may have accessed your private recordings and conversations</h3>
+    <p>Has someone ever recorded you with a Plaud AI voice recorder? It&#39;s possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands…</p>
+    <div class="meta"><span>The Verge, 16:08</span><a href="https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Detecting speech without AI in just 18 KiB of C</h3>
+    <p>Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 247 # Comments: 47</p>
+    <div class="meta"><span>Hacker News, 15:54</span><a href="https://arxiv.org/abs/2612.49265" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Exotic quantum vortexes can be modeled with soap bubbles</h3>
+    <p>Math describing a soap solution flowing past an obstacle matches quantum behavior.</p>
+    <div class="meta"><span>Ars Technica, 14:01</span><a href="https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Tell HN: Travis CI shutting down by July 2027</h3>
+    <p>I&#39;ve been using Travis CI for a while now. Yesterday I got this notification: Dear Customer, First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI/CD solutions. The competitive…</p>
+    <div class="meta"><span>Hacker News, 13:48</span><a href="https://news.ycombinator.com/item?id=51150413" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Google raises Pixel 11 prices by up to $350</h3>
+    <p>Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom&#39;s Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with 256GB of storage has jumped from $1,099 […]</p>
+    <div class="meta"><span>The Verge, 13:03</span><a href="https://www.theverge.com/tech/1063999/google-pixel-11-price-hike" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Anthropic says it ‘unintentionally’ sent chat and location data to a third party</h3>
+    <p>Anthropic said it &#34;unintentionally&#34; sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that &#34;Sift doesn&#39;t need all this data, and we shouldn&#39;t have sent it,&#34; as reported earlier by Axios and…</p>
+    <div class="meta"><span>The Verge, 11:56</span><a href="https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Disney rings in the new year with full trailer for Ahsoka S2</h3>
+    <p>&#34;I had a vision. I saw gods, wars, and the dark side.&#34;</p>
+    <div class="meta"><span>Ars Technica, 09:11</span><a href="https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Physical AI’s big year came with warning signs of a possible slowdown</h3>
+    <p>Physical AI trends to watch are remaking work, war, and robotics supply chains.</p>
+    <div class="meta"><span>Ars Technica, 07:00</span><a href="https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+</section>
+
+
+
+
+
+<section class="explore">
+  <h2>Расширяем кругозор</h2>
+  <div class="note">Смежные темы: наука, энергетика, материалы, инженерия</div>
+  
+  <article>
+    <h3>Tesla Cybercab ‘delivers itself’ to first buyer — we’ve seen this stunt</h3>
+    <p>Tesla delivered its first Cybercab to a private customer in Austin today, and the company says the $29,990 two-seater drove itself to the buyer’s home. If that sounds familiar, it’s because Tesla did the same thing with a Model Y in June 2025. It called that one the “world’s first autonomous…</p>
+    <div class="meta"><span>Electrek</span><a href="https://electrek.co/2026/12/23/tesla-first-cybercab-delivery-mkbhd-bet-stunt/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>Iran says US and Israeli strikes hit Fordow nuclear site, damage remains unclear</h3>
+    <p>Iran has told the International Atomic Energy Agency (IAEA) that air and missile attacks hit...</p>
+    <div class="meta"><span>Interesting Engineering</span><a href="https://interestingengineering.com/military/iran-fordow-nuclear-facility-attack" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+  <article>
+    <h3>China made a floating Moon car designed to reach a blistering 124 mph</h3>
+    <p>It’s been more than half a century since NASA astronauts last crawled across the lunar landscape in what amounted to a souped-up golf cart. Chinese engineers have now elected to forgo the wheel altogether to create a Moon buggy that truly flies. Continue Reading Category: Technology Tags: Moon …</p>
+    <div class="meta"><span>New Atlas</span><a href="https://newatlas.com/technology/floating-moon-car-reach-124-mph/" target="_blank" rel="noopener noreferrer">Оригинал</a></div>
+  </article>
+  
+</section>
+
+
+<footer>
+  <div>Прошлые выпуски</div>
+  <a href="../archive/2027-01-02.html">02.01</a><a href="../archive/2027-01-01.html">01.01</a><a href="../archive/2026-12-31.html">31.12</a><a href="../archive/2026-12-30.html">30.12</a><a href="../archive/2026-12-29.html">29.12</a><a href="../archive/2026-12-28.html">28.12</a><a href="../archive/2026-12-27.html">27.12</a><a href="../archive/2026-12-26.html">26.12</a><a href="../archive/2026-12-25.html">25.12</a><a href="../archive/2026-12-24.html">24.12</a><a href="../archive/2026-12-23.html">23.12</a><a href="../archive/2026-12-22.html">22.12</a><a href="../archive/2026-12-21.html">21.12</a><a href="../archive/2026-12-20.html">20.12</a>
+</footer>
+</main>
+</body>
+</html>
